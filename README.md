@@ -34,6 +34,24 @@ daily-screen-site/
 3. `index.html` の「日別アーカイブ」に、新しい号のカードを先頭に追加する（表紙サムネイル・日付・ニュース見出し数本・特集タイトル）。
 4. 変更ファイル一式をGitHubへアップロード（コミット）すれば、数分でサイトへ反映される。配信チャットには、表紙画像と号ページのURLが届く運用。
 
+## PWA対応（2026-12-04 実装）
+
+サイトはPWA（Progressive Web App）対応済み。スマホ・PCのブラウザから「アプリとしてインストール」でき、スタンドアロン表示・オフライン閲覧（取得済みの号）が可能。
+
+PWA関連ファイル（**毎朝の更新で上書き・削除しないこと**。号ページの追加や index.html の更新とは別に存在する）：
+
+```
+├── manifest.json        Web App Manifest（名前・アイコン・表示モード）
+├── sw.js                Service Worker（HTMLは network-first で常に最新、取得済みページはオフライン閲覧可）
+├── pwa.js               SW登録スクリプト（全ページの </body> 直前で読み込み）
+├── offline.html         未取得ページをオフラインで開いたときの案内ページ
+├── icon-192.png / icon-512.png / icon-maskable-512.png / apple-touch-icon.png / favicon-32.png
+```
+
+- 全ページ（index / issues / articles）の `<head>` に manifest・theme-color・apple-touch-icon 等のタグが入っている。号ページは前日のページをコピーして作る運用なので、タグは自動で引き継がれる。万一タグが無いページを作った場合は、既存ページの `<head>` 末尾と `</body>` 直前（pwa.js の script タグ）を揃えること
+- キャッシュ方針：HTMLは network-first（オンライン時は常に最新号が表示され、古いキャッシュで新着が見えない問題を回避）。CSS・画像はキャッシュ優先＋裏更新。sw.js を変更したら中の `VERSION` を上げること
+- プッシュ通知は未実装：GitHub Pages は静的ホスティングで、通知送信サーバーが置けないため。導入する場合は外部サービス（要相談）
+
 ## GitHub Pagesの公開設定（設定済み）
 
 - リポジトリの **Settings → Pages** で、Source「Deploy from a branch」、Branch `main` / `(root)` を選択済み。
