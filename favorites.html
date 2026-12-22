@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お気に入り | DAILY SCREEN</title>
+<meta name="description" content="DAILY SCREENで紹介した動画・記事・特集・チュートリアルのうち、お気に入りに保存したものをまとめて見るページ。保存はこの端末のブラウザ内だけに行われます。">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#141414">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="DAILY SCREEN">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="site-name" href="index.html">DAILY <span>SCREEN</span></a>
+    <p class="site-tagline">映像とデザインを、毎朝読む。</p>
+  </div>
+</header>
+
+<main class="wrap" id="ds-favorites-app">
+  <div class="section-label">お気に入り <small>FAVORITES — ★を付けた動画・記事を、まとめて見る</small></div>
+
+  <p class="ds-fav-note">お気に入りは、この端末のブラウザの中にだけ保存されます（アカウント登録は不要です）。別の端末・別のブラウザとは共有されません。号ページやトップのカードで ★ を押すと、ここに追加されます。</p>
+
+  <div class="ds-fav-controls">
+    <div class="ds-fav-chips" role="group" aria-label="種類で絞り込む">
+      <button type="button" class="ds-fav-chip is-active" data-filter="すべて">すべて</button>
+      <button type="button" class="ds-fav-chip" data-filter="ニュース">ニュース・動画</button>
+      <button type="button" class="ds-fav-chip" data-filter="特集">特集</button>
+      <button type="button" class="ds-fav-chip" data-filter="チュートリアル">チュートリアル</button>
+      <button type="button" class="ds-fav-chip" data-filter="号">号</button>
+    </div>
+    <input type="search" id="ds-fav-search" placeholder="タイトル・出典で検索" aria-label="お気に入りを検索">
+    <button type="button" id="ds-fav-clear">すべて削除</button>
+  </div>
+
+  <p id="ds-fav-summary" class="ds-fav-summary"></p>
+  <div id="ds-fav-list" class="ds-fav-grid"></div>
+
+  <p style="margin:32px 0 56px"><a class="back" href="index.html">← アーカイブへ戻る</a></p>
+</main>
+
+<footer class="site-footer">
+  <b>DAILY SCREEN</b> — お気に入り
+</footer>
+
+<script src="pwa.js"></script>
+</body>
+</html>

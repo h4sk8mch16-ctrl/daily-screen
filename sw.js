@@ -5,7 +5,7 @@
    - CSS・アイコン等の静的アセットは cache-first + 裏で更新 (stale-while-revalidate)
    - 画像は取得したものをキャッシュし、オフライン時はキャッシュから出す
    キャッシュ名にバージョンを含む。sw.js を更新したら VERSION を上げること。 */
-const VERSION = "ds-v1";
+const VERSION = "ds-v2";
 const STATIC_CACHE = VERSION + "-static";
 const PAGE_CACHE = VERSION + "-pages";
 const IMG_CACHE = VERSION + "-images";
@@ -16,6 +16,7 @@ const CORE = [
   "/daily-screen/offline.html",
   "/daily-screen/manifest.json",
   "/daily-screen/pwa.js",
+  "/daily-screen/favorites.html",
   "/daily-screen/icon-192.png",
   "/daily-screen/icon-512.png",
   "/daily-screen/apple-touch-icon.png"
