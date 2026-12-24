@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>チュートリアルまとめ | DAILY SCREEN</title>
+<meta name="description" content="DAILY SCREENのAE／Cavalryチュートリアルだけを集めたまとめページ。全74本。">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#141414">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="DAILY SCREEN">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="site-name" href="index.html">DAILY <span>SCREEN</span></a>
+    <p class="site-tagline">映像とデザインを、毎朝読む。</p>
+  </div>
+</header>
+
+<main class="article-wrap">
+  <div class="article-head">
+    <p class="kicker">AE／Cavalry チュートリアルまとめ</p>
+    <h1>チュートリアルまとめ</h1>
+    <p class="article-meta">After Effects／Cavalry のチュートリアルだけを、新しい順に全74本（各項目の「☆ お気に入り」も使えます）</p>
+  </div>
+  <div class="ds-summary-tools"><input id="ds-summary-search" type="search" placeholder="タイトル・内容から検索（例：エクスプレッション、Duplicator、タイポ）" aria-label="チュートリアルを検索"></div>
+  <div class="summary-nav"><a href="features.html">特集まとめへ →</a><a href="index.html">日別アーカイブへ →</a></div>
+  <article>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.24号</p>
+
+      <h2 class="feature-title">文字を、差し替えに強い仕組みにする</h2>
+      <p class="feature-subtitle">AEは地味だけど効くタイポの型を5つまとめ、Cavalryは文字の長さに自動で追従するテンプレートを作ります</p>
+      <p>今日は両方とも「文字を、差し替えに強い仕組みにする」2本。AEは地味だけど効くタイポの型を5つまとめ、Cavalryは文字の長さに自動で追従するテンプレートを作ります。</p>
+
+      <div class="news-item">
+        <h3><a href="https://videodb.org/5-essential-type-animations-in-after-effects/jS1YMWkm4DQ">派手さではなく「効く型」でタイポを上げる ― 5 Essential Type Animations in After Effects／Ben Marriott（YouTube）</a></h3>
+        <p class="news-meta">YouTube</p>
+        <figure>
+          <img src="assets/ae-essential-type.jpg" alt="5 Essential Type Animations in After Effects — Ben Marriott">
+          <figcaption>5 Essential Type Animations in After Effects — Ben Marriott</figcaption>
+        </figure>
+        <p>クライアントワークで実際に使う5種を12分に凝縮した回です。①急なイージング＋不透明度＋色／ブラーの微変化で出すクリーンな登場、②ラインから文字がせり出すマットリビール、③スケール104%から収まる「シンキング」、④トラッキングを広げて引く映画予告風、⑤ストローク文字＋グラデーションのエレガントな見せ方。最後はSource Textをエクスプレッションでリンクし、複製レイヤーの文言を一括で差し替えられるようにします。</p>
+        <p><strong>表現ポイント：</strong> 核は「派手な動きより、イージングと1〜2pxの質感付け」。広告のテロップやタイトルで毎回ゼロから悩まず、この5型から選んで微調整する引き出しになります。文言リンクは修正対応の時短にも直結します。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://kamilk.co.uk/tutorials/responsive-text-templates-in-cavalry/">文字が変わっても、レイアウトが崩れないテンプレート ― Responsive Text Templates in Cavalry／Kamil K（Kamil Kurylonek）</a></h3>
+        <p class="news-meta">kamilk.co.uk</p>
+        <p>※記事ページから作例画像を取得できなかったため、今回は画像なしで紹介します。</p>
+        <p>核はMeasure Textです。文字列の実寸（幅・高さ）を取得し、その値でテキストのオフセットやマットの大きさを決め、動きはAuto Animate（Position／Scale／Opacity＋遅延オプションを1つのBehaviourで）に任せます。さらにString Lengthを色のブレンドやRandomのSeed／Time Offsetに流用し、文言が変わるたびに少し違う表情が出るようにします。余白はMath＞Multiplyで「基準値×1.2」のように割合で足すのがコツです。</p>
+        <p><strong>表現ポイント：</strong> 「測る→その数値で組む」ので、コピーを差し替えても背景ボックスやマットが自動で追従します。多言語版や尺違いの量産テンプレート、Panasonicのような説明動画のテロップ基盤にそのまま使える考え方です。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong> まずCavalryから。短い単語1つにMeasure Text＋Auto Animateだけ繋ぎ、文字を長く書き換えて追従するか確かめるのが一番速いです。</p>
+    
+      <p><a href="issues/2026-12-24.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.23号</p>
+
+      <h2 class="feature-title">音を、データとして動かす</h2>
+      <p class="feature-subtitle">AEはMIDIの打点と強さをそのままキーに変え、Cavalryは音声ファイル自体を変形の入力に</p>
+      <p>今日は「音を、データとして動かす」2本。AEはMIDIの打点と強さをそのままキーに変え、Cavalryは音声ファイル自体を変形の入力にします。</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/midi-controlled-animation-after-effects-part-1">MIDIのノートを、そのままアニメーションのキーにする ― Using MIDI to Control Animation in After Effects | Part 1／Joey Korenman（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion</p>
+        <figure>
+          <img src="assets/ae-midi.jpg" alt="Tutorial: Using MIDI to Control Animation in After Effects | Part 1 — Joey Korenman, School of Motion">
+          <figcaption>Using MIDI to Control Animation in After Effects | Part 1 — Joey Korenman, School of Motion</figcaption>
+        </figure>
+        <p>Logicなどで演奏したMIDI（いつ・どの音を・どれだけ強く叩いたかという情報）を書き出し、無料スクリプト「O M MIDI」でAEに読み込む入門編です。読み込むとNullにチャンネルごとのスライダーとキーフレームが自動で並び、打点とベロシティがそのままアニメーションを駆動する値になります。Part 1は取り込みまで、応用のエクスプレッションはPart 2へ続きます。</p>
+        <p><strong>表現ポイント：</strong> 核は「波形を目で追わず、演奏データで同期する」こと。音楽にぴたりと合うタイミングや強弱のニュアンスを手付けせずに済むので、MV風タイトルやリズムに同期する広告のカット割り試作に応用できます。ただし近すぎる連打はフレーム単位で潰れる場合がある点は本文でも注意されています。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://cavalry.studio/docs/nodes/behaviours/sound/">音声ファイルを、変形と値のドライバーにする ― Sound | Cavalry（Cavalry公式ドキュメント）</a></h3>
+        <p class="news-meta">Cavalry公式</p>
+        <p>※公式ドキュメントのページから作例画像を取得できなかったため、今回は画像なしで紹介します。</p>
+        <p>音声ファイルを読み込み、その音でシェイプの変形や任意の値を動かすBehaviourの公式解説です。Modeは2つで、Spectralは周波数をバンドごとに分けて出力し、LevelはRMS／Peakの音量だけを軽く出力します。Frequency BandsやEqualiserで使う帯域を絞り、Auto-Normaliseで出力を0〜1に整え、Smoothing Frames／Sub Stepsで信号をなめらかにできます。</p>
+        <p><strong>表現ポイント：</strong> 核は「音を波形としてではなく、帯域ごとの数値として使う」こと。低音だけに反応するタイポのうねりや、ボーカルの帯域で開くイコライザー風グラフィックなど、楽曲と連動するモーションをCavalry内で完結させられます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong> まずCavalryから。短いループ音源を1つ入れ、Levelモードで円のスケールだけを動かすと、接続の感覚が数分で掴めます。</p>
+    
+      <p><a href="issues/2026-12-23.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.22号</p>
+
+      <h2 class="feature-title">複製を、システムにする</h2>
+      <p class="feature-subtitle">AEはエクスプレッションでMoGraph風の放射状カスケード、CavalryはDuplicatorをそのまま立体化</p>
+      <p>今日は両方とも「複製を、システムにする」2本。AEはエクスプレッションでMoGraph風の放射状カスケードを組み、CavalryはDuplicatorをそのまま立体化します。</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/faking-c4d-mograph-module-after-effects">AEの中で、Cinema 4DのMoGraphを再現する ― Faking the C4D MoGraph Module in After Effects／Joey Korenman（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion</p>
+        <figure>
+          <img src="assets/ae-mograph-fake.jpg" alt="Tutorial: Faking the C4D MoGraph Module in After Effects — Joey Korenman, School of Motion">
+          <figcaption>Faking the C4D MoGraph Module in After Effects — Joey Korenman, School of Motion</figcaption>
+        </figure>
+        <p>中心から飛び出すドット1つの簡単なアニメーションを、放射状に量産して万華鏡のような動きにするチュートリアルです。核は2つで、回転は <code>index</code> から総数を逆算して「360 ÷ 個数 × 自分の順番」で自動配置し、タイミングはTime Remapping＋スライダー制御で複製ごとにずらします。複製を増やしても配置は崩れません。</p>
+        <p><strong>表現ポイント：</strong> 「1個を上手く作り、残りは関係式で増やす」発想です。ロゴ周りの放射アニメーションや、要素数が直前まで変わるタイトル演出で、手付けの複製地獄から抜けられます。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://antoninwork.gumroad.com/l/fxlbd?layout=discover&amp;recommended_by=search">DuplicatorにDeformerを1つ足して、立体にする ― 3D Duplicator V2 for Cavalry／Antonin.work（Gumroad）</a></h3>
+        <p class="news-meta">Gumroad ｜ Antonin.work</p>
+        <figure>
+          <img src="assets/cavalry-3d-duplicator.jpg" alt="Tutorial: 3D Duplicator V2 for Cavalry — Antonin.work">
+          <figcaption>3D Duplicator V2 for Cavalry — Antonin.work</figcaption>
+        </figure>
+        <p>DuplicatorのDeformersに「3D Duplicator」を入れるだけで、平面の複製群が回転できる立体ボリュームになるツールと、その解説動画です。球・立方体・らせん・DNAなど16種の立体や自作3Dモデル（.obj／.glb等）へ複製を分布でき、立体同士のMorphも0〜100%の1値＋Staggerで制御できます。要Cavalry 2.8以降、有料（$8.56+表記）。</p>
+        <p><strong>表現ポイント：</strong> 核は「2Dの複製設計のまま、奥行きだけ後付けする」こと。点の集合で立体が浮かぶキービジュアル風の動きや、プロダクト周りの回転するパターン表現を、Cavalry内で完結させられます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong> まずAEから。ドット1つに回転のエクスプレッションだけ入れて複製を増やし、円が自動で閉じる感覚を掴むのが一番速いです。</p>
+    
+      <p><a href="issues/2026-12-22.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.21号</p>
+
+      <h2 class="feature-title">地味だが毎日効く</h2>
+      <p class="feature-subtitle">AEは知っているつもりのエクスプレッション5つの使い分け、CavalryはNull 1つでブラーを操る小技</p>
+      <p>今日は「地味だが毎日効く」2本。AEは知っているつもりのエクスプレッション5つの使い分け、CavalryはNull 1つでブラーを操る小技です。</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/amazing-expressions-in-after-effects">loopOutだけじゃない、エクスプレッション5つの実務的な使い分け ― Amazing Expressions in After Effects／Caleb Ward（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion</p>
+        <figure>
+          <img src="assets/ae-amazing-expressions.webp" alt="Tutorial: Amazing Expressions in After Effects — Caleb Ward, School of Motion">
+          <figcaption>Amazing Expressions in After Effects — Caleb Ward, School of Motion</figcaption>
+        </figure>
+        <p>地味に見えて実務で差が出る5つをまとめたチュートリアルです。<code>loopOut("offset")</code> はキーフレームの増分を繰り返して等速移動を作り、キー間隔を詰めるだけで速度調整ができます。<code>index</code> は複製するたびに辺の数や回転が増えるような量産の核、<code>linear()</code> はスライダー0〜100をスケール5〜20へ変換するような範囲の翻訳、<code>clamp()</code> は値の上限・下限を守る安全装置、<code>valueAtTime()</code> は他レイヤーの過去の値を拾って遅延コピーを作る仕組みです。</p>
+        <p><strong>表現ポイント：</strong> 核は「アニメーションをキーではなく、関係式で持つ」こと。テンプレート化する広告案件や、要素が増減するタイトル周りで、修正が1か所で済むリグになります。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=1M8z8OrVRbA">ブラー量を、Nullの位置でそのまま操る ― Animate Blur in Minutes using Cavalry App／First Keyframe（YouTube）</a></h3>
+        <p class="news-meta">YouTube ｜ First Keyframe</p>
+        <figure>
+          <img src="assets/cavalry-animate-blur.jpg" alt="Tutorial: Animate Blur in Minutes using Cavalry App — First Keyframe">
+          <figcaption>Animate Blur in Minutes using Cavalry App — First Keyframe</figcaption>
+        </figure>
+        <p>任意のシェイプにブラーをかけ、その強さをアニメーションさせる短いチュートリアルです。手順は、まずブラーマップを作り、Luminance Blurフィルターを加え、その効きをNullでコントロールできるようにしてから、Null側を動かしてアニメーションにします。数分で組める構成で、チャプターも「マップ作成→フィルター追加→Null制御→アニメーション」の4段階に分かれています。</p>
+        <p><strong>表現ポイント：</strong> 核は「ぼかしを数値ではなく、画面上のコントローラーの動きで決める」こと。フォーカスの移り変わりや、要素が近づく／遠ざかる奥行き表現を、キーを細かく打たずに直感的に調整できます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong> まずAEから。三角形1つに <code>loopOut("offset")</code> を入れ、キー間隔を変えて速度が変わる感覚だけでも、offset型の使いどころが掴めます。</p>
+    
+      <p><a href="issues/2026-12-21.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.20号</p>
+
+      <h2 class="feature-title">手付けを、手続きに置き換える</h2>
+      <p class="feature-subtitle">AEは文字を1文字ずつ打たずにText Animatorで量産し、Cavalryは数値を色へ自動変換する</p>
+      <p>今日は「手付けを、手続きに置き換える」2本。AEは文字を1文字ずつ打たずにText Animatorで量産し、Cavalryは数値を色へ自動変換します。</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/text-animators-after-effects">プリセット任せにしない、Text Animatorの組み立て方 ― Animating Type with Text Animators in After Effects／Joey Korenman（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion</p>
+        <figure>
+          <img src="assets/ae-text-animators.jpg" alt="Tutorial: Animating Type with Text Animators in After Effects — Joey Korenman, School of Motion">
+          <figcaption>Tutorial: Animating Type with Text Animators in After Effects — Joey Korenman, School of Motion</figcaption>
+        </figure>
+        <p>「BOUNCE」という文字が下から飛び上がって跳ねる動きを題材に、Text Animatorの仕組みを基礎から組み立てるチュートリアルです。核はAnimator（変えるプロパティ）とRange Selector（効く範囲）の分離で、PositionのAnimatorを複数重ね、1つ目で初期位置、2つ目でオーバーシュート、3つ目で戻りを分担させます。Range SelectorのShapeをRamp Downにして文字同士を重ね、Ease High／Ease Low（各50%程度）で着地の粘りを作ります。</p>
+        <p><strong>表現ポイント：</strong>一度組めば、文言を打ち替えるだけで同じ動きが全文字に適用されます。タイトルが何十本も並ぶ広告や番組系の案件で、1文字ずつキーを打つ手付けから、手続き型の量産へ切り替える型になります。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2025/03/9-ways-of-colour-coding-data-in-cavalry/">数値を、そのまま色に翻訳する9つの方法 ― 9 Ways of Colour Coding Data in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ 作例解説</p>
+        <p>※この回は記事ページから作例画像を取得できなかったため、画像なしで紹介します。</p>
+        <p>Radial Chartを例に、データの色分けを9通り比べる作例です。主軸はNumber Range to Colourで、値の集合を0〜1へ変換してGradientへ流し込みます。条件で選び分けたい時はComparisonを「しきい値より大きいか」のYes／Noゲートとして使い、動きを付けたい時はValue BlendをNumber Range to Colourへつないで、チャートが0%→100%へ伸びるアニメーション自体に色変化を連動させます。大半の手法はBar Chartにも流用できます（Gradient Stroke／Gradient Overlayだけ別構成が必要）。</p>
+        <p><strong>表現ポイント：</strong>核は「色を塗るのではなく、値から変換する」こと。数値が変われば色も追随するので、ランキングや指標が差し替わるインフォグラフィックス、データ連動のタイトル周りを、手作業の塗り替えなしで更新できます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。「BOUNCE」1語にAnimatorを2つ重ねてRamp Down＋Ease 50%まで通すだけでも、プリセットとの差が短時間で体感できます。</p>
+    
+      <p><a href="issues/2026-12-20.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.19号</p>
+
+      <h2 class="feature-title">きれいなベクターに、手触りと回り込みを足す</h2>
+      <p class="feature-subtitle">AEはプラグインなしで手描きの質感を作り、Cavalryは文字を図形の周りに流し込む</p>
+      <p>今日は「きれいなベクターに、手触りと回り込みを足す」2本。AEはプラグインなしで手描きの質感を作り、Cavalryは文字を図形の周りに流し込みます。</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/tricks-for-creating-a-hand-drawn-look-in-after-effects">ベクターのきれいさを、手描きの揺らぎに変える ― Tricks for Creating a Hand-Drawn Look in After Effects／Erin Bradley（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion</p>
+        <figure>
+          <img src="assets/ae-hand-drawn.webp" alt="Tricks for Creating a Hand-Drawn Look in After Effects — Erin Bradley, School of Motion">
+          <figcaption>Tricks for Creating a Hand-Drawn Look in After Effects — Erin Bradley, School of Motion</figcaption>
+        </figure>
+        <p>AE標準機能だけで、クリーンなベクターアニメーションに手描き感を足すチュートリアルです。Roughen Edgesで輪郭を崩し（BorderとScaleが要）、円＋Roughen Edges＋Gaussian Blur＋MultiplyでPhotoshop風のブラシ質感の影を作り、Fractal Noise（Contrastを大きく上げ、EvolutionにHoldキー＋<code>loopOut()</code>）でチラつく紙の粒を重ね、最後にPosterize Timeを12fpsにしてコマ落としの手描きリズムにします。</p>
+        <p><strong>表現ポイント：</strong>核は「質感は調整レイヤー一括ではなく、要素ごとに効きを変える」こと。調整レイヤー任せにせず輪郭・影・粒を別々に仕込むから、イラスト系の広告やタイトルでも破綻しにくい型になります。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/tutorials/text-wrap-around-shapes-in-cavalry/">Rayの衝突で、文字を図形に回り込ませる ― Text Wrap around Shapes in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ 作例解説</p>
+        <p>※この回は記事ページから作例画像を取得できなかったため、画像なしで紹介します。</p>
+        <p>InDesignのような本当のテキスト回り込みではなく、モーショングラフィックス的に模す作例です。要はRayツールで、1点から伸びる線が物体に当たるまでのCollisionデータを使い、RayをDuplicatorで列状に並べて段落の行に見立て、各Rayに1行ずつ文字を載せます。図形の内側だけに流す場合はDuplicatorのModeをMaskにし、Sort＋Linearで上から並べ替え、はみ出しはText＞Sub-MeshのIs Withinで隠します。</p>
+        <p><strong>表現ポイント：</strong>核は「行の長さを文字数ではなく、衝突までの距離で決める」こと。図形を動かせば行長も追随するので、プロダクトやロゴを文字が避けて流れるタイトル周り、図形の中にコピーを詰めるレイアウト表現に応用できます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。植木鉢のような単体シェイプ1つにRoughen Edges→Posterize Time 12fpsまで通すだけでも、手描き化の効きどころが短時間で掴めます。</p>
+    
+      <p><a href="issues/2026-12-19.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.18号</p>
+
+      <h2 class="feature-title">アニメーション前の仕込みで差がつく</h2>
+      <p class="feature-subtitle">AEはキャラクターを動かす前のリグの型、Cavalryは1枚のグラデーションを波へ変える型</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/5-hacks-that-will-supercharge-your-2d-character-animation-workflow-in-after-effects">動かす前に、関節・名前・呼吸を仕込む ― 5 2D Character Animation Workflow Hacks for After Effects／School of Motion</a></h3>
+        <p class="news-meta">School of Motion</p>
+        <figure>
+          <img src="assets/ae-character-hacks.webp" alt="5 2D Character Animation Workflow Hacks for After Effects — School of Motion">
+          <figcaption>5 2D Character Animation Workflow Hacks for After Effects — School of Motion</figcaption>
+        </figure>
+        <p>2Dキャラクターを速く、崩さず動かすための5つの型です。関節位置にNullを置いて親にし、回転の中心はアンカーポイント工具（Y）で関節へ合わせる。呼吸のような繰り返しは <code>Math.sin</code> を使ったエクスプレッションで回し、レイヤーは <code>L_Arm_Upper_CTRL</code> のように左右・役割・CTRLまで名前で揃え、手足はシェイプレイヤーで作ってAE内で長さや太さを直せるようにします。</p>
+        <p><strong>表現ポイント：</strong>核は「キーを打つ量を減らす仕込み」。Null階層＋命名規則＋繰り返しの自動化が揃えば、修正は関節のNullと数値の変更で済みます。人物アイコンやマスコットが歩く・頷く広告カットでも、最初にこの型で組めば後半の直しが速くなります。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/tutorials/animated-gradients-in-cavalry/">1枚のグラデーションを、遅れて流れる波にする ― Animated Gradients in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ 作例解説</p>
+        <p>※この回は記事ページから作例画像を取得できなかったため、画像なしで紹介します。</p>
+        <p>グラデーションを付けた基本シェイプをDuplicatorへ入れ、Staggerで遅延を付けると、色が順に流れる複雑な波になります。駆動は3通りで、OscillatorにNumber Rangeを組み合わせてOffsetやストップ位置を動かす方法、NoiseでColor Blendまで揺らす方法、そしてキーフレームで速度を細かく作る方法。仕上げにGlowやGrain、元のシェイプへのストロークで複製同士のコントラストを足す提案もあります。</p>
+        <p><strong>表現ポイント：</strong>核は「色の動きも、形と同じくBehaviourで駆動する」こと。Oscillator／Noiseの出力をグラデーション側へ回せば、背景の波、ロゴ下地の色流れ、タイトル周りの面のうねりを、シェイプを増やさずにループ化できます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずCavalryから。シェイプ1枚＋Duplicator＋Staggerだけで波の骨格ができ、OscillatorをOffsetへつなぐ実験までが短時間で進みます。</p>
+    
+      <p><a href="issues/2026-12-18.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.17号</p>
+
+      <h2 class="feature-title">手付けをリグに置き換える</h2>
+      <p class="feature-subtitle">AEは転がる立方体を1つのNullで操り、Cavalryは点とダッシュを円環に掃引させる</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/rolling-rigging-cube-after-effects">転がりを手付けせず、Nullひとつで操る ― Rigging and Rolling a Cube in After Effects／Joey Korenman（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion ｜ Joey Korenman</p>
+        <figure>
+          <img src="assets/ae-rolling-cube.jpg" alt="Rigging and Rolling a Cube in After Effects — Joey Korenman, School of Motion">
+          <figcaption>Rigging and Rolling a Cube in After Effects — Joey Korenman, School of Motion</figcaption>
+        </figure>
+        <p>正方形／立方体が正確に転がるリグを、エクスプレッションで組むチュートリアルです。操作するのは「box control」Nullひとつで、そのX位置を動かすだけで回転と、接地を保つための上下動が連動します。後半は失敗例からリグを組み直す過程まで見せ、最後は接地の瞬間にカーブを尖らせるなど、重さの付け方も扱います。</p>
+        <p><strong>表現ポイント：</strong>核は「回転をX位置から逆算し、角が浮かないようYを補正する」発想。ロゴのブロック、箱型プロダクト、アイコンが転がって止まる演出で、キーはX位置だけに減らせます。プロジェクトファイルとリグ完成版も配布されています。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=sKofXnBxTfk">点とダッシュを、円環のスイープに変える ― Radial Sweep Effect Just Like Studio Dumbar in Cavalry／Avii.motion（YouTube）</a></h3>
+        <p class="news-meta">YouTube ｜ Avii.motion</p>
+        <figure>
+          <img src="assets/cavalry-radial-sweep.jpg" alt="Radial Sweep Effect Just Like Studio Dumbar in Cavalry — Avii.motion">
+          <figcaption>Radial Sweep Effect Just Like Studio Dumbar in Cavalry — Avii.motion</figcaption>
+        </figure>
+        <p>Studio Dumbar風の表現を題材に、単純なドットとダッシュを円形に並べ、放射状に掃引するモーションを作ります。基本図形の円環配置から、興味の持続する円形パターンへ組み上げていく手順で、フォントはMD Thermochromeを使用。実験的なモーショングラフィックスやジェネラティブなパターンへの応用を想定した回です。</p>
+        <p><strong>表現ポイント：</strong>核は「直線的な要素を極座標に置き直し、回転方向へ流す」こと。Duplicator的な円環配置＋角度方向のオフセットが効けば、時計盤面、レーダー、ロゴを囲む装飾リングなど、広告のタイトル周りで使い回せる型になります。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。配布リグでNullを左右に振るだけでも転がりの理屈が掴め、自分のシェイプに差し替える実験までが短時間で進みます。</p>
+    
+      <p><a href="issues/2026-12-17.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.16号</p>
+
+      <h2 class="feature-title">平面に、揺れと奥行きを足す</h2>
+      <p class="feature-subtitle">AEは手持ち風の揺れを数値で制御し、Cavalryは平面の複製を球体へ投影する</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/how-to-simulate-camera-shake-adobe-after-effects">揺れは手付けせず、wiggleをスライダーで操る ― How to Simulate Camera Shake in Adobe After Effects／Jason Boone（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion ｜ Jason Boone</p>
+        <figure>
+          <img src="assets/ae-camera-shake.webp" alt="How to Simulate Camera Shake in Adobe After Effects — Jason Boone, School of Motion">
+          <figcaption>How to Simulate Camera Shake in Adobe After Effects — Jason Boone, School of Motion</figcaption>
+        </figure>
+        <p>手持ち撮影風のカメラシェイクを、Positionへの <code>wiggle</code> で作る手順です。基本は頻度1・振幅25の控えめな揺れ。そこからNullを「Controller」にしてFrequencyとAmplitudeのSlider Controlを置き、ピックウィップでつなぐことで、揺れの強弱をキーフレームで演出できる形にします。最後はAdjustment Layer＋Transformへ同じ式を入れ、複数レイヤーへ一括で効かせます。</p>
+        <p><strong>表現ポイント：</strong>核は「揺れを感覚でなく、頻度と振幅の2数値で設計する」こと。爆発やヒットの瞬間だけAmplitudeを上げる、ロゴ出現では小さく残すなど、広告のインパクト演出で揺れの出入りをコントローラ側で一元管理できます。端が見える事故は先に少しスケールアップしておくのが前提です。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/03/sphere-distribution-in-cavalry/">平面の複製を、球体の表面へ投影する ― Sphere Distribution in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ 作例解説</p>
+        <p>※この回は記事ページから作例画像を取得できなかったため、画像なしで紹介します。著者自身が「チュートリアルではなくプロジェクト概要」と断る回で、完成セットアップの考え方を読む記事です。</p>
+        <p>Duplicatorは本来1平面にしか複製できません。そこで3D空間に点を作り、2Dビューへ投影し、Z-Depthでスケールと押し出し、法線方向へカードを回す仕組みをJavaScriptレイヤーで組んだ作例です。分布は2種で、鱗のように重なるFibonacci球と、緯度×経度で総数が決まるGlobe型（例：10×15＝150個）。RadiusはX／Y／Z別に変えられ、球でなく卵形にもできます。</p>
+        <p><strong>表現ポイント：</strong>核は「3Dソフトへ行かず、Cavalry内で <code>toComp</code> 的な投影を自作する」発想。Distribution用JSがScale、Z-Depth、法線回転を一括で駆動する構造は、回る地球儀状のロゴ、球面に貼るアイコン群、商品を囲むカードの回転など、2.5Dの見せ場に応用できます。描画は重いので解像度を抑えるのが著者の注意点です。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。<code>wiggle(1,25)</code> を打ってControllerのスライダー化まで進めれば、10分で使い回せる揺れリグになります。Cavalryは配布ファイルを開いて構造を眺める読み物としてどうぞ。</p>
+    
+      <p><a href="issues/2026-12-16.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.15号</p>
+
+      <h2 class="feature-title">数で制御する</h2>
+      <p class="feature-subtitle">AEは1文字をスライダーで何百文字にも増やして線にし、Cavalryは物理シミュレーションをFieldという“力”で操縦する</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/mastering-text-animation-expression-controllers-after-effects">1文字を増やして、テーパーする線に変える ― Mastering Text Animation with Expression Controllers in After Effects／Kyle Hamrick（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion ｜ Kyle Hamrick</p>
+        <figure>
+          <img src="assets/ae-text-expression-controllers.webp" alt="Mastering Text Animation with Expression Controllers in After Effects — Kyle Hamrick, School of Motion">
+          <figcaption>Mastering Text Animation with Expression Controllers in After Effects — Kyle Hamrick, School of Motion</figcaption>
+        </figure>
+        <p>Text Animatorの後編です。Source Textに <code>.repeat()</code> を書き、繰り返し回数をSlider Controlへピックウィップでつなぐと、1文字打つだけで長さをスライダーで変えられる「Lengthリグ」ができます。その文字列をマスクパスに沿わせ、Range SelectorのShapeとModeで両端が細くなるテーパー線や、湯気／スピード線のバリエーションまで作ります。併せて <code>clamp</code>、<code>valueAtTime</code>、<code>Math.abs</code>、<code>speed</code> など実務で効く関数も6行の自作エクスプレッションで学べます。</p>
+        <p><strong>表現ポイント：</strong>核は「文字を絵ではなく、数で増減できる素材として扱う」こと。点線、罫線、軌跡のような線を、描き直さずスライダー1つで長さ・密度を調整できるため、タイトル周りの装飾線やインフォグラフィックのガイド線を量産・修正する場面で効きます。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/04/using-fields-in-forge-dynamics/">物理は放任せず、Fieldで操縦する ― Using Fields in Forge Dynamics／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ 解説記事</p>
+        <p>※この回は記事ページから作例画像を取得できなかったため、画像なしで紹介します。</p>
+        <p>Forge Dynamicsシリーズ第2回。テーマはFields＝シミュレーション内部の「力」です。使ったのはField 2つとFalloff 1つだけ。それでも回転と衝突の混沌はForge側が引き受け、人は力の種類と強さだけを演出します。もう一つの要点は初期設定で、DuplicatorのRandom分布に楕円と矩形の2形だけを入れ、Shape IDとIndex ContextでDensityを50と5のように対照的に分け、重さの違いまで1つの仕組みで制御することです。</p>
+        <p><strong>表現ポイント：</strong>核は「キーフレームで押さず、力の配分で動きを決める」こと。まずFieldを1つだけ入れて値を振り、次に外して別のFieldを試し、最後にFalloffと組み合わせる、という著者の進め方がそのまま実験手順になります。ロゴの破片が渦に巻かれる、粒子が一方向へ流れるといった広告の物理表現で、ランダムに見えて狙い通りに寄せたいときに有効です。キーフレームなしで解像度や形の差し替えにも適応できます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。ピリオド1文字＋<code>.repeat()</code>＋スライダーだけでLengthリグが完成し、5分で「文字が線になる」手応えがあります。CavalryはFieldを1種類ずつ試す実験としてどうぞ。</p>
+    
+      <p><a href="issues/2026-12-15.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.14号</p>
+
+      <h2 class="feature-title">複製を、遅れてついてこさせる</h2>
+      <p class="feature-subtitle">AEは1語をリング状に切り分けて回転を波及させ、Cavalryは1枚の矩形を再帰的に割って、生きているグリッドにする</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=azVS6tPuEac">1語をタイル化し、リングごとに遅れて回す ― How to make these kinetic type rings in After Effects (with expressions)／masd.lab（YouTube）</a></h3>
+        <p class="news-meta">YouTube ｜ masd.lab</p>
+        <figure>
+          <img src="assets/ae-kinetic-rings.jpg" alt="How to make these kinetic type rings in After Effects (with expressions) — masd.lab">
+          <figcaption>How to make these kinetic type rings in After Effects (with expressions) — masd.lab</figcaption>
+        </figure>
+        <p>1語をCC RepeTileで正方形いっぱいに敷き詰め、円マスクで同心円のリングに切り分けます。キーフレームは先頭のLeaderだけ。残りのリングはエクスプレッションでLeaderの回転を少し遅れて再生し、回転が内側へ波のように伝わったあと、文字が再び揃って読める、という仕掛けです。プラグインなし、エクスプレッション3本だけです。</p>
+        <p><strong>表現ポイント：</strong>核は <code>valueAtTime</code> による遅延再生と、<code>numLayers - index</code> で各リングの順番を取り、Mask Expansionで次のリングを作る組み合わせ。ロゴや商品名を円形に回すタイトル、カウントダウンの数字リングなど、1つの動きから「波及する気持ちよさ」を作りたい場面にそのまま転用できます。遅延0.1秒／リング間隔130pxが本編の基準値、詰めれば密度も上がります。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/04/recursive-subdivision-plugin-in-cavalry/">矩形を割って割って、proceduralなグリッドにする ― Recursive Subdivision Plugin in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ 解説記事</p>
+        <figure>
+          <img src="assets/cavalry-recursive-subdivision.png" alt="Recursive Subdivision Plugin in Cavalry — Kamil K">
+          <figcaption>Recursive Subdivision Plugin in Cavalry — Kamil K</figcaption>
+        </figure>
+        <p>矩形をランダムに再帰分割し、Composition Timeで手続き的にアニメーションさせるプラグインの解説です。各セルには動画・静止画・Shader・色を入れられ、Bevelで角を丸めるなどBehaviourの追加も可能。コントローラは「全体サイズと分割の深さ／セルと溝のサイズ／セルの割り方／アニメーション」の4群で、最小セルサイズ・最大セル数・Depthで上限を切るのが、1,000ピース超で重くならないための要点です。</p>
+        <p><strong>表現ポイント：</strong>核は「分割そのものをアニメーションにする」発想と、Contours to Sub-Meshes → Sub-Mesh の順で初めてセルごとに色やShaderを割り当てられる、という順序の理解。モンドリアン的な面割りが呼吸する背景、写真をセルに流し込むコラージュ、情報量の多いインフォグラフィックの土台に有効です。ループは200フレーム以上で使うのが推奨です。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。Leaderに回転キーを2つ打って複製するだけで波及が見えるので、10分で手応えがあります。Cavalryはプラグイン導入が要る分、週末の仕込み枠でどうぞ。</p>
+    
+      <p><a href="issues/2026-12-14.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.13号</p>
+
+      <h2 class="feature-title">変形と選択の精度を上げる</h2>
+      <p class="feature-subtitle">AEは“動いているものはパペットで曲げられない”という常識を裏技で外し、Cavalryは狙った子メッシュだけに効かせる選び方</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.tutkit.com/en/text-tutorials/28732-puppet-tool-in-after-effects-distorting-animated-objects-with-pins">動いている絵も、全面ソリッドのメッシュで曲げる ― Puppet Tool in After Effects: Deforming Animated Objects with Pins／Philipp Sniechota（Tutkit）</a></h3>
+        <p class="news-meta">Tutkit ｜ 図解テキストチュートリアル</p>
+        <figure>
+          <img src="assets/ae-puppet-tool.webp" alt="Puppet Tool in After Effects: Deforming Animated Objects with Pins — Philipp Sniechota, Tutkit">
+          <figcaption>Puppet Tool in After Effects: Deforming Animated Objects with Pins — Philipp Sniechota, Tutkit</figcaption>
+        </figure>
+        <p>Trim Pathsで伸びていく枝の装飾は、そのままだと正確でも「貼り付いた絵」に見えます。ところがアニメ済みのレイヤーに直接ピンを打つと、メッシュが最初の形で固定され、動いた部分がメッシュからはみ出して縁が裂けます。本題はその回避策：コンポ全面を覆うソリッドを用意し、そちらにピンを打ってメッシュを全面に張り、三角形を約1,400まで増やしてからソリッドを隠す。すると下のアニメーションごと、破綻なく曲げられます。</p>
+        <p><strong>表現ポイント：</strong>核は「メッシュは被写体ではなく画面全体に張る」という発想の転換。伸びる線画やロゴの描画アニメに、後付けで風や手の揺らぎのような有機的なうねりを足せます。wiggleは振幅を控えめに、が破綻しないコツです。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2025/12/select-only-sub-mesh-you-need-in-cavalry/">狙った子メッシュだけを選ぶ、Index Contextの精度 ― Select only Sub-Mesh you need in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ 動画付き解説記事</p>
+        <figure>
+          <img src="assets/cavalry-submesh-select.png" alt="Select only Sub-Mesh you need in Cavalry — Kamil K">
+          <figcaption>Select only Sub-Mesh you need in Cavalry — Kamil K</figcaption>
+        </figure>
+        <p>Sub-Meshの続編で、テーマは変形ではなく「選択の精度」。鍵はIndex Contextで、設計の特定部分だけにBehaviourや色、Shaderを割り当てる考え方です。もう一つの学びは構造の違い：Duplicatorの中で形状を親子付けすると親の変更が子へ伝播して補正が増えるのに対し、Duplicatorを二重にすると階層ごとに「レベル」ができ、Mesh Explorerでもそのまま見えて、狙った階層だけをIndex Contextで触れます。著者は後者を推奨しています。</p>
+        <p><strong>表現ポイント：</strong>核は「複製の構造そのものが、後からの選択しやすさを決める」こと。文字の一部だけ色を変える、特定段だけ遅らせるといった部分適用が前提のタイポやパターンを組むとき、最初からDuplicatorの階層で設計しておくと大規模でも破綻しません。11月24日紹介のSub-Mesh Deformer（文字が逃げる表現）とは別角度の、土台側の回です。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。既存の線画アニメに全面ソリッド＋ピンを試すだけで、「貼り付き感」がどれだけ消えるかすぐ分かります。Cavalryは手持ちシーンをMesh Explorerで開き、階層の見え方を確認するところからで十分です。</p>
+    
+      <p><a href="issues/2026-12-13.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.12号</p>
+
+      <h2 class="feature-title">動きの嘘を、自然に見せる</h2>
+      <p class="feature-subtitle">AEは速度グラフと“速い瞬間に切り替える”手品、Cavalryは円をぼかすだけで溶け合うメタボール風背景</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/3-pro-tips-after-effects-beginners">速い瞬間に隠せば、切り替えはバレない ― 3 Pro Tips for After Effects Beginners／Nol Honig（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion ｜ 動画付き解説記事</p>
+        <figure>
+          <img src="assets/ae-3-pro-tips.webp" alt="3 Pro Tips for After Effects Beginners — Nol Honig, School of Motion">
+          <figcaption>3 Pro Tips for After Effects Beginners — Nol Honig, School of Motion</figcaption>
+        </figure>
+        <p>初心者向けと銘打ちつつ、実務の核が3つ入った回。①Easy Ease（F9）とSpeed Graphで、ビーチボールの放物線を「投げ出しは速く、頂点で止まり、落下で加速」に直す。②調整レイヤーにPosterize Time（12fps化）＋Roughen Edgesを重ね、全体に手描き風の質感を一括で付ける。③本命はSleight-of-Hand：文字が最も速く動く瞬間に中身を差し替えると、観客は切り替えに気づかない、というトランジションの原理です。</p>
+        <p><strong>表現ポイント：</strong>核は「切り替えは、静止時でなく最高速の瞬間に置く」こと。Speed Graphの山の頂点でカット／差し替えをすれば、ロゴのモーフやテロップの入れ替えが継ぎ目なく見えます。調整レイヤーの2段重ねは、完成後に全体の質感だけを差し替える“最後の味付け”として案件のテイスト違いにも使い回せます。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://prabros.com/cavalry/">円＋ぼかしだけで、溶け合う背景を作る ― Learning Cavalry — Metaball-esque Background／Prabros.</a></h3>
+        <p class="news-meta">Prabros. ｜ 作例動画付き解説ページ</p>
+        <figure>
+          <img src="assets/cavalry-metaballs.png" alt="Learning Cavalry — Metaball-esque Background — Prabros.">
+          <figcaption>Learning Cavalry — Metaball-esque Background — Prabros.</figcaption>
+        </figure>
+        <p>円をDuplicator（Random Distribution）でばらまき、コンポジション寸法をDuplicatorに接続して画面全体に広げる。色はColor GeneratorのAnalogousで青系パレットを自動生成。動きは2つのNoise Behaviourが担い、1つはDuplicatorのShape Position、もう1つは円のサイズへ（Separate Channelを外してXYを均一に）。最後にBlurをかけて不透明度を下げると、円同士が溶け合うメタボール風背景が1分ほどで完成します。</p>
+        <p><strong>表現ポイント：</strong>核は「メタボール専用機能を使わず、Blurで境界を溶かす」発想。Frequencyを0.5まで落とすと動きがゆったりし、背景として主張しすぎません。色パレットとNoiseのSeedを変えるだけで別テイストの背景が量産できるので、タイトル裏やイベント映像のループ背景の叩き台に最適です。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。既存の文字アニメの最高速フレームで1文字だけ差し替えてみると、手品の効き目がすぐ体感できます。Cavalryは円10個＋Blurから始めて、Noiseは後付けが安全です。</p>
+    
+      <p><a href="issues/2026-12-12.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.11号</p>
+
+      <h2 class="feature-title">キーフレームを減らして、動きを数式とコードに任せる</h2>
+      <p class="feature-subtitle">AEは最後のキーフレームの速度から弾みを自動で生むエクスプレッション、CavalryはJavaScript 1本でバウンスする文字の仕組みごと組み立てる公式入門</p>
+
+      <div class="news-item">
+        <h3><a href="https://motiondesign.school/blog/4-advanced-after-effects-expressions-made-easy/">キーフレームの「余韻」を、計算で作る ― 4 Advanced After Effects Expressions Made Easy／Denys（Motion Design School）</a></h3>
+        <p class="news-meta">Motion Design School ｜ 解説記事</p>
+        <figure>
+          <img src="assets/ae-elastic-bounce.gif" alt="4 Advanced After Effects Expressions Made Easy — Denys, Motion Design School">
+          <figcaption>4 Advanced After Effects Expressions Made Easy — Denys, Motion Design School</figcaption>
+        </figure>
+        <p>前編「Top 3」の続編で、ループの次に進む4本＋おまけ。核は①Elastic／Bounce：直前キーフレームの速度 velocityAtTime を拾い、amp／freq／decay で減衰振動を足して「止まった後の弾み」を自動生成する。ほか②time−inPoint でレイヤーをずらしても壊れない等速移動、③Math.sin でキーフレームなしの規則的な上下動、ボーナスは Slider で文字数を操るタイピング＋点滅カーソルです。</p>
+        <p><strong>表現ポイント：</strong>弾みを手打ちせず「最後の速度から余韻を計算する」発想が核。amp／freq／decay を Expression Controls に出しておけば、ロゴやテロップの着地の柔らかさを案件ごとにスライダーで詰められます。sin の方は時計の針やループする装飾など、周期が読める動きに強いです。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://cavalry.studio/docs/tech-info/scripting/scripting-getting-started/">スクリプト1本で、バウンス文字の仕組みごと組む ― Getting Started with Scripting／Cavalry公式（Scene Group）</a></h3>
+        <p class="news-meta">Cavalry公式ドキュメント ｜ 公式ドキュメント（この回は公式ドキュメントのページから作例画像を取得できなかったため、画像なしで紹介します）</p>
+        <p>CavalryのJavaScript入門。サンプルは「画面上から文字が1文字ずつ落ちてバウンスする」アニメを、api.create／api.set／api.keyframe／api.connect だけで組み立てます。Text Shapeを作り、Sub-Meshを Deformers に接続して文字単位に分け、Staggerの shapeTimeOffset で落下タイミングをずらし、magicEasing の BounceOut で着地を弾ませるまでが1スクリプト。レイヤーIDは右クリック Copy Layer Id、属性パスは Copy Scripting Path で拾う手順も示されます。</p>
+        <p><strong>表現ポイント：</strong>核は「手作業の手順を、そのまま再実行できるコードにする」こと。一度書けば文字や色を差し替えて同じリグを量産でき、タイトル違い・言語違いが多い広告のバリエーション制作や、定型テロップの自動組み立てに応用できます。まず Demo Scenes &gt; JavaScript の既成例を Run してから書き換えるのが安全です。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。ScaleにElasticを貼り、decayだけ触ると「硬い着地／柔らかい着地」の違いがすぐ分かります。Cavalryはサンプルをそのまま実行し、fontSizeと色だけ変えるところからで十分です。</p>
+    
+      <p><a href="issues/2026-12-11.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.10号</p>
+
+      <h2 class="feature-title">1本の線から形を作る／文字に箱を追わせる</h2>
+      <p class="feature-subtitle">AEは太さが変わるストロークだけで髪や葉を生やし、Cavalryは背景ボックスが文字の長さに自動で付いてくるリビール</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/wavy-tapered-strokes-after-effects">パスを描かず、ストロークの太さで形を作る ― Getting Started with Wave and Taper in After Effects／Sarah Wade（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion ｜ 動画付き解説記事</p>
+        <figure>
+          <img src="assets/ae-wave-taper.webp" alt="Getting Started with Wave and Taper in After Effects — Sarah Wade, School of Motion">
+          <figcaption>Getting Started with Wave and Taper in After Effects — Sarah Wade, School of Motion</figcaption>
+        </figure>
+        <p>シェイプレイヤーのStrokeにあるTaper（先細り）とWave（うねり）だけを使い、プラグインなしで「風になびくポニーテール」と「伸びていくシダの葉」を作る回。TaperはStart／EndのLength・Width・Easeで輪郭を決め、WaveはAmount・Wavelength・Phaseでうねりを作り、Phaseを動かせば揺れ続けます。葉の方はTrim Pathsと組み合わせ、Create Nulls From PathsのTrace Pathで茎の成長に葉を追従させます。</p>
+        <p><strong>表現ポイント：</strong>核は「面を描かず、線の太さの変化で面に見せる」こと。パスアニメーションで1本ずつ揺らすより圧倒的に速く、線が伸びて先細る植物・髪・触手のような有機モーションや、ラインが生き物のようにうねるタイトル周りの装飾に応用できます。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/07/text-box-reveal-template-in-cavalry/">背景ボックスが、文字に遅れて付いてくる ― Text Box Reveal Template in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ 解説記事</p>
+        <figure>
+          <img src="assets/cavalry-text-box-reveal.png" alt="Text Box Reveal Template in Cavalry — Kamil K">
+          <figcaption>Text Box Reveal Template in Cavalry — Kamil K</figcaption>
+        </figure>
+        <p>テキストのBackgroundを複製して連ね、文字が1文字ずつ現れるのに合わせて背景ボックスやアウトラインが少し遅れて追いかけるリビール・テンプレート。土台はText Backgroundが元のテキストに100％追従すること（コピーを変えれば箱も自動で変わる）。駆動はValue Arrayに集めた「Animate In 0–100」をVisibility Sequenceへ流し、消える側はValue BehaviourのTime Delayで遅らせることで残像のようなトレイルを作ります。</p>
+        <p><strong>表現ポイント：</strong>核は「前の要素の出力を、次の要素の入力にする」連鎖。背景→アウトライン→次の背景と遅延を積み重ねるだけで段数が増えるので、テロップやキーワード強調の出現演出を、文字数に依存しない使い回せる型にできます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。太いストローク1本にTaperを入れてPhaseだけ動かすと、10分で「線が生きる」感覚が掴めます。Cavalryの方は、まずBackgroundを1つだけ付けて遅延なしで追従を確認してから段数を増やすのが安全です。</p>
+    
+      <p><a href="issues/2026-12-10.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.09号</p>
+
+      <h2 class="feature-title">コントローラーで操る</h2>
+      <p class="feature-subtitle">AEは1つのヌルで複数を連動させるリグ、Cavalryはバラバラにした文字を4キーフレームで元の並びへ戻す</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/intro-to-expression-rigs-in-after-effects">1つのコントローラーで、全部を連動させる ― Intro to Expression Rigs in After Effects／Nol Honig・Zack Lovatt（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion ｜ Advanced Motion Methodsからの解説記事＋動画</p>
+        <figure>
+          <img src="assets/ae-expression-rigs.webp" alt="Intro to Expression Rigs in After Effects — Nol Honig / Zack Lovatt, School of Motion">
+          <figcaption>Intro to Expression Rigs in After Effects — Nol Honig / Zack Lovatt, School of Motion</figcaption>
+        </figure>
+        <p>コントローラー役のヌルにSlider／Angle／CheckboxのExpression Controlsを集め、各レイヤーの回転・スケール・不透明度をそこへつなぐ入門編。片方だけ符号を反転させて逆回転させる、Checkboxとif/elseで表示を切り替える、wiggleの頻度と振幅を読む、までを小さな四角2つで実演します。</p>
+        <p><strong>表現ポイント：</strong>核は「値を各レイヤーに書かず、コントローラーに集約する」こと。修正がスライダー1つで全体に効くので、ロゴ周りの連動アニメやタイトルの一括調整など、広告案件の差し替え対応で効く型です。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/06/procedural-scrambled-text-template-setup-in-cavalry/">バラバラにした文字を、機械的に組み直す ― Procedural Scrambled Text Template Setup in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ 解説記事</p>
+        <p>※この回は記事ページから作例画像を取得できなかったため、画像なしで紹介します。</p>
+        <p>文字を重ならないように散らし、元の位置へ戻して組み直すスクランブル・テンプレート。全体はわずか4キーフレーム（アウトを含めても6）で駆動します。散らす側はApply Distribution（実験的機能のため設定で有効化が必要）、戻す側はBlend Sub-Mesh Positionsで、同じTextレイヤーから「散らした状態」と「元の状態」の2つのメッシュを持つのが仕組みです。</p>
+        <p><strong>表現ポイント：</strong>核は、散らす／戻すを別レイヤーで作らず1つのテキストから生成すること。文字数（String Length）をRandomのSeedに使うと、コピーごとに散らかり方が変わる。文字列を差し替えるだけで使い回せるので、キネティックタイプのタイトルやテロップの出現演出のテンプレートになります。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。ヌル1つにSliderを置き、四角2つのスケールを「片方は＋、片方は−」でつなぐだけで、リグ化の手応えが10分で掴めます。</p>
+    
+      <p><a href="issues/2026-12-09.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.08号</p>
+
+      <h2 class="feature-title">追わせる、システムで考える</h2>
+      <p class="feature-subtitle">AEは1つの動きに残像を追従させ、Cavalryはレイヤーを積む発想から、つないで増やす発想へ切り替える</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/animated-trails-expressions-after-effects">動きを、少し遅れて追う残像リグを作る ― Easy Animated Trails with Expressions／Zack Lovatt（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion ｜ 動画付き解説記事</p>
+        <figure>
+          <img src="assets/ae-trails.jpg" alt="Easy Animated Trails with Expressions — Zack Lovatt / School of Motion">
+          <figcaption>Easy Animated Trails with Expressions — Zack Lovatt / School of Motion</figcaption>
+        </figure>
+        <p>主レイヤーのPositionを、子レイヤーが少し遅れて追う「トレイル」を作る回。核は <code>valueAtTime()</code> で、子側のキーフレームを消し、親の「少し前の時刻の値」を読ませる。さらにレイヤーの <code>index</code> で「1つ前のレイヤーを見る」ようにすると、複製するだけで残像が連なり、遅れ量はSlider Controlに集約できる。</p>
+        <p><strong>表現ポイント：</strong>手でずらした複製と違い、元の動きを直せば残像全体が追随する。タイトルがシュッと残る動き、ロゴの軌跡、UI要素のカスケードなど、広告のキネティック表現でそのまま使える型。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/getting-started-with-cavalry-5-things-every-beginner-should-know">レイヤーを積まず、システムとして組む入口 ― Getting Started with Cavalry: 5 Things Every Beginner Should Know／School of Motion</a></h3>
+        <p class="news-meta">School of Motion ｜ 5分読みの解説記事</p>
+        <figure>
+          <img src="assets/cavalry-duplicator-grid.webp" alt="Getting Started with Cavalry: 5 Things Every Beginner Should Know — School of Motion">
+          <figcaption>Getting Started with Cavalry: 5 Things Every Beginner Should Know — School of Motion</figcaption>
+        </figure>
+        <p>Cavalry入門を5項目で整理した回。①レイヤーでなくシステムで考える、②Duplicatorが中心、③Behaviourがエクスプレッションの代わりになる、④リアルタイム再生で試行錯誤する、⑤画面構成はAEと対応づけて覚える。例では円1つをDuplicatorでグリッド配置し、半径にRandom Behaviourを付けて30個を一気にばらつかせる。</p>
+        <p><strong>表現ポイント：</strong>核は「1個作って、手で増やさず、Duplicator＋Behaviourで増やしてばらつかせる」こと。AEで複製とオフセットに時間をかけていた量産型モーションを、Cavalry側で試す判断材料になる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。手持ちのテキスト1つに <code>valueAtTime(time-0.1)</code> の子を2〜3枚重ねるだけで、リグ化の効き目がすぐ見える。Cavalryの方は円とDuplicatorだけで同じ「増やす」感覚を比べてみると違いが掴みやすい。</p>
+    
+      <p><a href="issues/2026-12-08.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.07号</p>
+
+      <h2 class="feature-title">繰り返す、受け渡す</h2>
+      <p class="feature-subtitle">AEはキーフレームを増やさず動きをループさせ、Cavalryは配置した形の群れを、そのまま物理演算へ受け渡す</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=3hi5SP0nU-Q">キーフレーム2つで、動きをずっと繰り返す ― How to Loop Animations in After Effects | LoopOut Expressions Tutorial／Platform Training</a></h3>
+        <p class="news-meta">YouTube ｜ 約3分半</p>
+        <figure>
+          <img src="assets/ae-loopout.jpg" alt="How to Loop Animations in After Effects | LoopOut Expressions Tutorial — Platform Training">
+          <figcaption>How to Loop Animations in After Effects | LoopOut Expressions Tutorial — Platform Training</figcaption>
+        </figure>
+        <p>エクスプレッションの基本を確認しながら、loopOutの3種を使い分ける短い回。cycle＝同じ動きを繰り返す、continue＝最後の速度のまま伸ばす、pingpong＝往復させる。キーフレームは最初の2つだけで、以降は式が自動で回してくれる。</p>
+        <p><strong>表現ポイント：</strong>核は「ループの種類を動きの性格で選ぶ」こと。回転や点滅はcycle、弾む・揺れるはpingpong、流れ続ける背景はcontinue。CMのループ納品やSNS用の繰り返しモーションで、複製キーフレームの管理から解放される。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/08/seamlessly-blend-duplicators-with-physics-in-cavalry/">配置した群れを、切れ目なく物理に渡す ― Seamlessly Blend Duplicators with Physics in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">kamilk.co.uk ｜ 作例動画付き解説記事</p>
+        <figure>
+          <img src="assets/cavalry-blend-duplicators.png" alt="Seamlessly Blend Duplicators with Physics in Cavalry — Kamil K">
+          <figcaption>Seamlessly Blend Duplicators with Physics in Cavalry — Kamil K</figcaption>
+        </figure>
+        <p>Blend Sub-Mesh Positionで、Duplicator Aの配置→Duplicator Bの配置→Forge Dynamicsの物理、と位置を段階的にブレンドする仕組み。コツはAとBのシェイプ数を揃えることと、B側の動きが止まる前にForgeへ渡すこと。Forgeの開始はStart Frameにマーカーをリンクして調整する。</p>
+        <p><strong>表現ポイント：</strong>核は「1つのDuplicatorで全部やらず、小さなセットアップを積んで受け渡す」こと。整列したロゴやアイコンの群れが崩れて散る、集まって形になる、といった広告のトランジションを、切れ目なく1本の動きにできる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。手持ちの動き1つにloopOut(&quot;pingpong&quot;)を入れるだけで、3種の違いがすぐ体感できる。Cavalryの方は数合わせから始まるので、アイコン数個の小さな群れで試すのがおすすめ。</p>
+    
+      <p><a href="issues/2026-12-07.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.06号</p>
+
+      <h2 class="feature-title">実写に乗せる、数式で回す</h2>
+      <p class="feature-subtitle">AEはカメラトラックで実写の中に文字を置き、Cavalryは三角関数で3つの円を互いに回し続ける</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=yaT3YwIK-BI">実写のカメラを解析し、その中にグラフィックを置く ― 3D Camera Tracker | Effects of After Effects／Jake In Motion（Jake Bartlett）</a></h3>
+        <p class="news-meta">YouTube ｜ 約19分</p>
+        <figure>
+          <img src="assets/ae-3d-camera-tracker.jpg" alt="3D Camera Tracker | Effects of After Effects — Jake In Motion">
+          <figcaption>3D Camera Tracker | Effects of After Effects — Jake In Motion</figcaption>
+        </figure>
+        <p>AE標準の3D Camera Trackerを、設定から実践まで通す回。トラックの設定→Shot Type→トラックポイントの選択肢→高度な設定、と進み、後半は地面平面と原点の設定、シーンのスケールを整える「正規化（Normalize、Workbenchの無料スクリプト紹介あり）」、最後にトラックした空間へアセットを挿入するまでを見せる。</p>
+        <p><strong>表現ポイント：</strong>核は「解析して終わりでなく、原点と地面を決め、スケールを正規化してから置く」こと。実写カットにタイトルやUI、ロゴを貼るCM合成でそのまま使う手順で、正規化を挟むと後からの位置・大きさ調整が破綻しにくい。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2025/12/three-body-problem-in-cavalry/">3つの円を、離れも重なりもさせずに回す ― Three Body Problem in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">kamilk.co.uk ｜ 作例動画付き解説記事（画像なし：記事ページから作例画像を取得できなかったため）</p>
+        <p>3つの楕円が、大きさを変えながらも互いに離れず・境界を越えずに回り続ける動きを作る。楕円C0を親にして全体の位置をロックし、半径の和から三角形の辺a・b・cを作り、余弦定理で角度γを求めて、クランプ→arccos→C2＝(b cosγ, b sinγ)までをJS Mathノードに組む、という数学主導のセットアップ。</p>
+        <p><strong>表現ポイント：</strong>核は「軌道を手で描かず、辺と角度から位置を毎フレーム計算させる」こと。くっついたまま回るドットの群れ、惑星風の周回モーション、ロゴ周りのオービット要素など、「関係性を保ったまま動く」表現に転用できる。JS Mathの組み方の型としても読み応えがある。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。手持ちの実写1カットで「解析→原点設定→テキストを1つ置く」までなら短時間で終わり、合っているかがすぐ見える。Cavalryの方は数式の写経から始まるので、腰を据える枠で。</p>
+    
+      <p><a href="issues/2026-12-06.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.05号</p>
+
+      <h2 class="feature-title">質感と歪みで手触りを足す</h2>
+      <p class="feature-subtitle">AEはマットを重ねてテクスチャを仕込み、Cavalryは直線の束を1つのエフェクトで有機的にうねらせる</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=httMaxrBNtk">キーフレーム最小で、質感だけを重ねる ― After Effects Textures and Mattes - Animation Tutorial／Ben Marriott</a></h3>
+        <p class="news-meta">YouTube ｜ Ben Marriott（プロジェクトファイル配布あり）</p>
+        <figure>
+          <img src="assets/ae-textures-mattes.jpg" alt="After Effects Textures and Mattes - Animation Tutorial — Ben Marriott">
+          <figcaption>After Effects Textures and Mattes - Animation Tutorial — Ben Marriott</figcaption>
+        </figure>
+        <p>1本のアニメーションを最初から最後まで解体し、どう質感を作ったかを見せる回。核はアニメーションそのものではなく、マットを積み重ねてテクスチャを切り抜き／重ねる工程で、動きのキーフレームは最小限でも画面がリッチになる。買ったテクスチャ素材（Looper Pack系）の使い方まで含む実務寄りの内容。</p>
+        <p><strong>表現ポイント：</strong>核は「動きでなくマット×テクスチャの重ねで密度を作る」こと。フラットになりがちな広告のシェイプアニメに、粒・擦れ・印刷感を後付けで足したい時にそのまま効く。キャラ物の質感付けにも応用可。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=jd1GCXkWGqk">直線の束を、文字の形にうねらせる ― Tangential Warp Kinetic Type in Cavalry／Avii.motion</a></h3>
+        <p class="news-meta">YouTube ｜ Avii.motion</p>
+        <figure>
+          <img src="assets/cavalry-tangential-warp.jpg" alt="Tangential Warp Kinetic Type in Cavalry — Avii.motion">
+          <figcaption>Tangential Warp Kinetic Type in Cavalry — Avii.motion</figcaption>
+        </figure>
+        <p>Tangential Warpエフェクトの解説。単純な水平線の束から始め、それを滑らかで有機的な歪みに変え、最終的にキネティックタイプらしい流れる歪みを作る。エフェクトの理解→単純な形の歪み→パスの視覚的可能性、の順で進むので、初めて触る人でも追える。</p>
+        <p><strong>表現ポイント：</strong>核は「元の素材は直線だけ、歪みはエフェクト1つに任せる」こと。タイポやロゴの背景に流れるライン、地形・等高線のようなうねりを足したい時に、Cavalry側で素早く試作できる。昨日のAE側の点の実験と対で、歪みの作り方の引き出しになる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずCavalryから。直線＋Tangential Warpだけで最初のうねりがすぐ出て、パラメータの効きが掴みやすい。AEの方は手持ちの1カットにテクスチャを1枚重ねる所からで十分。</p>
+    
+      <p><a href="issues/2026-12-05.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.04号</p>
+
+      <h2 class="feature-title">1つの仕掛けから量産する</h2>
+      <p class="feature-subtitle">AEは小さな点1つから全文字を生やし、Cavalryは1本の動画から105本まで自動で書き出す</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=nIB6eXSyf7s">文字は打たない、ピンクの点1つから生やす ― How to make these three kinetic type experiments in After Effects (with expressions)／masd.lab</a></h3>
+        <p class="news-meta">YouTube ｜ masd.lab（エクスプレッション一覧のスライド付き）</p>
+        <figure>
+          <img src="assets/ae-kinetic-dot.jpg" alt="How to make these three kinetic type experiments in After Effects — masd.lab">
+          <figcaption>How to make these three kinetic type experiments in After Effects — masd.lab</figcaption>
+        </figure>
+        <p>文字を1字ずつコンポに分け、キーフレームは文字側に打たない。核は2本だけ――Scaleは <code>index</code> と <code>numLayers</code> で文字ごとに遅延をずらし、<code>ease()</code> で点から大きくなる動きを作る。Positionは <code>linear()</code> で各文字を点の位置から本来の中心へ送る。その点の動かし方を変えるだけで、Motion Sketchで描く／Quick Burstで弾けさせる／<code>Math.cos</code>・<code>Math.sin</code> で円運動させる、の3実験に化ける。</p>
+        <p><strong>表現ポイント：</strong>核は「アニメーション本体はエミッター（点）1つ、文字は式で追随させる」こと。タイトルやロゴタイプで、点の軌跡を変えるだけでバリエーションが量産できる。以前紹介した同作者のカスケードと組めば、キネティックタイプの引き出しが一気に増える。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/01/advanced-dynamic-rendering-in-cavalry-part-3/">1本を105本に、言語と解像度を自動で差し替える ― Advanced Dynamic Rendering in Cavalry Part 3／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ kamilk.co.uk（3部作の最終回・作例動画付き）</p>
+        <figure>
+          <img src="assets/cavalry-dynamic-render.png" alt="Advanced Dynamic Rendering in Cavalry Part 3 — Kamil K">
+          <figcaption>Advanced Dynamic Rendering in Cavalry Part 3 — Kamil K</figcaption>
+        </figure>
+        <p>Dynamic Renderingの仕上げ編。Render ManagerのDynamic Index（書き出しごとに0,1,2…と増える読み取り専用値）を起点に、<code>Math.floor()</code> で言語の切り替えタイミングを作り、Moduloで引用文の行を循環させる。Formatted Stringsでファイル名とフォルダまで自動生成するので、5引用×3解像度×多言語＝最大105本でも手作業のリネームはゼロ。1本→5本→35本→105本と段階的に増やす進め方が示される。</p>
+        <p><strong>表現ポイント：</strong>核は「差し替えは手でやらず、Indexの割り算と余りで設計する」こと。SNSのサイズ展開、多言語版、名前・文言違いの量産案件で、Cavalryを書き出し工場にできる。CSVチャート回で作ったテンプレートと繋げると効く。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。点＋2本の式だけで最初の実験（Motion Sketch）が数分で動き、達成感が早い。Cavalryの方は小さく1→5本のテスト書き出しから始めるのが正解。</p>
+    
+      <p><a href="issues/2026-12-04.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.03号</p>
+
+      <h2 class="feature-title">動きに重さと流れを与える</h2>
+      <p class="feature-subtitle">AEは跳ねるボールに自動で潰れ伸びを付け、Cavalryは点の列を波の束に変える</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/squash-stretch-after-effects">斜め移動でも潰れる、自動スカッシュ＆amp;ストレッチ ― Tutorial: Squash and Stretch in After Effects／Joey Korenman（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion ｜ schoolofmotion.com（プロジェクトファイル／Auto-Squash-and-Stretchリグ付き）</p>
+        <figure>
+          <img src="assets/ae-squash-stretch.jpg" alt="Tutorial: Squash and Stretch in After Effects — Joey Korenman">
+          <figcaption>Tutorial: Squash and Stretch in After Effects — Joey Korenman（School of Motion）</figcaption>
+        </figure>
+        <p>アニメーション12原則の一つ「スカッシュ＆amp;ストレッチ」を、ボールが跳ねる作例で基礎から解説する一本。斜めに動く対象では単純なX／Yスケールが破綻するため、Transformエフェクトを3つ重ね（回転→スケール→逆回転）、<code>valueAtTime</code>で前後1フレームの位置から移動角度を求めて自動で潰れ方向を決めるリグまで組む。</p>
+        <p><strong>表現ポイント：</strong>核は「潰れは手で付けるのでなく、速度と角度から計算させる」こと。ロゴやアイコン、UI要素のポップにこのリグを当てれば、イージングだけでは出ない重さと勢いが付く。CMの要素アニメーションの底上げに直結する。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/01/abstract-wave-paths-in-cavalry/">点をパスにし、Noiseで波の束をうねらせる ― Abstract Wave Paths in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ kamilk.co.uk（作例動画付き解説記事）</p>
+        <figure>
+          <img src="assets/cavalry-wave-paths.png" alt="Abstract Wave Paths in Cavalry — Kamil K">
+          <figcaption>Abstract Wave Paths in Cavalry — Kamil K</figcaption>
+        </figure>
+        <p>使うのはPoints to PathとNoise Behaviourの2つだけ、という潔いリグ。Array Distributionの制御点にNullを最大5個ほど置いて形をアートディレクションし、複製はDuplicatorに任せて本数を稼ぐ。NoiseはPosition Contextを切って均一な揺れにし、Frequency→Seed→Time Scaleの順に1項目ずつ確認しながら詰める手順が肝。</p>
+        <p><strong>表現ポイント：</strong>核は「波は描かず、点＋Noiseのルールで発生させる」こと。StrokeのColor Blend＋Staggerで色をずらし、Fillを薄く重ねれば面の波にもなる。テック系・音楽系の背景ループや、タイトル背後の抽象モーションにそのまま使える。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずCavalryから。Null 3個＋Points to Path＋Noiseだけで波の核がすぐ見える。AEのリグは角度計算の理解に少し時間がかかるので、週末の腰据え枠で。</p>
+    
+      <p><a href="issues/2026-12-03.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.02号</p>
+
+      <h2 class="feature-title">キャラクターと物理、どちらも“仕掛けで動かす”</h2>
+      <p class="feature-subtitle">AEは関節からリグを組んで羊を持ち上げさせ、Cavalryはパスの流れに粒子を乗せて衝突で色を変える</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/character-animation-in-after-effects">関節は円で作る、DuikでIK化してストップモーション風に ― Insanely Easy Character Animation in After Effects／Mike Labrow（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion ｜ schoolofmotion.com（プロジェクトファイル付き）</p>
+        <figure>
+          <img src="assets/ae-character.jpg" alt="Insanely Easy Character Animation in After Effects — Mike Labrow">
+          <figcaption>Insanely Easy Character Animation in After Effects — Mike Labrow（School of Motion）</figcaption>
+        </figure>
+        <p>肩・肘・手首、股・膝・足首に円形の関節を置き、腕と脚を重なりが円になるよう分割してから、無料のDuikでボーンとIKリグを生成する解説。音楽の拍に合わせて上下動を打ち、質感はブラシテクスチャ＋Time Remapping＋Turbulent Displace、仕上げにPosterize Timeでコマ落とし感を出す。</p>
+        <p><strong>表現ポイント：</strong>核は「絵の分割と関節位置で動きの9割が決まる」こと。先に紹介したDuik Angela入門がリグの入口なら、こちらは実制作のポージングまで。マスコットやイラストキャラを動かすCM・SNS案件で、そのまま手順書になる。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/04/mastering-path-fields-and-collision-events-in-forge-dynamics/">パスに沿って流し、ぶつかった瞬間に色を変える ― Mastering Path Fields and Collision Events in Forge Dynamics／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ kamilk.co.uk（動画付き解説記事）</p>
+        <figure>
+          <img src="assets/cavalry-path-fields.png" alt="Mastering Path Fields and Collision Events in Forge Dynamics — Kamil K">
+          <figcaption>Mastering Path Fields and Collision Events in Forge Dynamics — Kamil K</figcaption>
+        </figure>
+        <p>Cavalry 2.6で加わったForge DynamicsのPath Fieldを使い、粒子をパスの流れ（Flow Force）に乗せて誘導する解説。Groupsをタグとして使い分ければ、AはVortexで回しBはDirectionで押すといった出し分けができ、Color Collision Eventで「当たったら色が変わる」反応まで付けられる。完成形は顕微鏡で見たような粒子の群れ。</p>
+        <p><strong>表現ポイント：</strong>核は「物理は放任せず、Fieldで進路を演出する」こと。Density（重さ）とFlow Forceのバランス、急カーブではDraw Captureで力の重なりを見るのがコツ。ロゴの周りを粒子が流れる演出や、科学・テック系の背景に強い。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずCavalryから。円を数個置いてPath Field 1本で流し、衝突で色が変わる所までで核が掴める。AEのリグは関節円の下ごしらえに時間がかかるので、腰を据える日に。</p>
+    
+      <p><a href="issues/2026-12-02.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.01号</p>
+
+      <h2 class="feature-title">1つの形を、ルールで増やして揺らす</h2>
+      <p class="feature-subtitle">AEはバーを複製して音波にし、Cavalryは平らな帯をねじって立体に見せる。どちらも元は1要素だけ</p>
+
+      <div class="news-item">
+        <h3><a href="https://motiondesign.school/blog/repeater-and-wiggle-transform/">バー1本をRepeaterで増やし、Wiggleで音波にする ― Repeater and Wiggle Transform in After Effects／Motion Design School</a></h3>
+        <p class="news-meta">Motion Design School ｜ motiondesign.school（動画付き解説記事）</p>
+        <p>縦バー1本のシェイプにRepeaterをかけ、Copiesと間隔でバーの列を作り、Positionへ <code>wiggle(freq, amp)</code> を入れて各バーをランダムに上下させるクイックチップ。列が波打てば音波／イコライザー風の動きになり、Copiesをスライダーにエクスプレッションでつなぐと、本数を時間で増減させることもできる。</p>
+        <p><strong>表現ポイント：</strong>核は「並べるのはRepeater、揺らすのはwiggle」と役割を分けること。バーの色や太さを変えるだけで、BGM連動風の背景、ポッドキャストや音楽系告知のループ素材に応用できる。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=iSh5KnUU1M8">平らな帯をねじって、2.5Dのリボン文字にする ― How to Create a 2.5D Twist Animation in Cavalry Tutorial／Satriyo Atmojo（Atmojo Design）</a></h3>
+        <p class="news-meta">Satriyo Atmojo ｜ YouTube（元ネタはHeyalisa Motionの技法）</p>
+        <figure>
+          <img src="assets/cavalry-25d-twist.jpg" alt="How to Create a 2.5D Twist Animation in Cavalry Tutorial — Satriyo Atmojo">
+          <figcaption>How to Create a 2.5D Twist Animation in Cavalry Tutorial — Satriyo Atmojo。</figcaption>
+        </figure>
+        <p>2Dシェイプだけで3Dオブジェクトがねじれたような錯覚を作る解説。マスキングで帯の表裏の見え方を切り分け、Staggerで動きをずらして伝播させるため、帯が滑らかにひねり返る。サムネイルの黒いリボン文字のように、平らなタイポが立体的に回るルックが完成形。</p>
+        <p><strong>表現ポイント：</strong>核は「立体感はモデルではなく、マスクの切り分け＋遅延で作る」こと。ロゴや短い単語を帯に載せれば、タイトルやSNSのループ文字にそのまま転用できる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEから。バー1本＋Repeater＋wiggleだけで音波の核が5分で掴め、Cavalryのねじりはその後にマスク1枚で試すと理解が早い。</p>
+    
+      <p><a href="issues/2026-12-01.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.30号</p>
+
+      <h2 class="feature-title">1つの動きを、遅れて量産する</h2>
+      <p class="feature-subtitle">AEは1枚のカードの動きを25枚へずらして伝播させ、Cavalryは1枚の写真をマスク越しにずらして画面いっぱいに広げる</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=3PlS5zjhFxY">キーフレームは1枚だけ、残りは valueAtTime で遅れて追う ― How to make this kinetic type cascade in After Effects (with expressions)／masd.lab</a></h3>
+        <p class="news-meta">masd.lab ｜ YouTube</p>
+        <figure>
+          <img src="assets/ae-kinetic-cascade.jpg" alt="How to make this kinetic type cascade in After Effects (with expressions) — masd.lab">
+          <figcaption>How to make this kinetic type cascade in After Effects (with expressions) — masd.lab。</figcaption>
+        </figure>
+        <p>黒いカードに白い単語を置き、最下層のLeaderだけにPositionキーフレームを打つ解説。上に重ねた25枚のコピーは、valueAtTimeでLeaderの動きを8フレームずつ遅れて再生するため、カードが1枚ずつ剥がれるカスケードになる。上下2つのスタックを1つのDelayスライダーで束ね、作業エリアをDelayの倍数に合わせるとシームレスループになる。</p>
+        <p><strong>表現ポイント：</strong>核は「アニメーションは1つ作り、遅延で量産する」こと。thisComp.numLayers − indexで各コピーの順番を決める型は、ロゴやテロップが波のように連なるタイトル・告知の量産にそのまま使える。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/03/image-shader-manipulation-in-cavalry/">写真をマスクの位置でずらし、Duplicatorで敷き詰める ― Image Shader Manipulation in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ kamilk.co.uk（動画付き解説記事）</p>
+        <figure>
+          <img src="assets/cavalry-image-shader.jpg" alt="Image Shader Manipulation in Cavalry — Kamil K">
+          <figcaption>Image Shader Manipulation in Cavalry — Kamil K。</figcaption>
+        </figure>
+        <p>写真にマスクをかけ、Image ShaderのOffsetをGet Vectorでマスクの位置に連動させる解説。マスク＋画像の組をDuplicator 2段で画面全体へ複製すると、各マスクの中で写真がずれて見え、円や六角形のタイル越しに画像が押し出されるような表現になる。JavaScriptは使わず標準機能だけで組み、コンポサイズに紐づけたプロシージャルなリグにするため、数値を変えるだけで5本でも20本でもバリエーションを書き出せる。</p>
+        <p><strong>表現ポイント：</strong>核は「ずらす量を手で打たず、複製のIndex Contextから取る」こと。マスク形状を変えるだけでルックが変わるので、写真素材を使うKVやSNS向けの量産フォーマットに強い。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEのカスケードから。Leaderに2つキーフレームを打ち、コピー1枚にvalueAtTimeの遅延を入れる所までで核が掴める。Cavalryの方は、円マスク1つでOffsetが連動するかだけを先に確認すると早い。</p>
+    
+      <p><a href="issues/2026-11-30.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.29号</p>
+
+      <h2 class="feature-title">速さと、大量の文字を手早く作る</h2>
+      <p class="feature-subtitle">AEはプラグインなしで先細りのスピード線、Cavalryは段落まるごとを少ないキーフレームで動かすテンプレート</p>
+
+      <div class="news-item">
+        <h3><a href="https://motiondesign.school/blog/speed-lines-in-after-effects-tutorial/">先細りの線を複製して、速さの放射を作る ― Speed Lines with Shape Layers in After Effects Tutorial／Motion Design School</a></h3>
+        <p class="news-meta">Motion Design School ｜ motiondesign.school</p>
+        <figure>
+          <img src="assets/ae-speed-lines.gif" alt="Speed Lines with Shape Layers in After Effects Tutorial — Motion Design School">
+          <figcaption>Speed Lines with Shape Layers in After Effects Tutorial — Motion Design School。</figcaption>
+        </figure>
+        <p>シェイプレイヤーの矩形にTrim Pathsを足し、Endを0%→100%へ動かして線を伸ばす短い解説。先細り（tapered）な線を1本作ったら複製して位置・長さ・角度にばらつきを与え、放射状に広げる。仕上げにGlowやブラーで質感を足すところまでが手順になっている。</p>
+        <p><strong>表現ポイント：</strong>核は「1本の良い線＋Trim Paths＋複製のばらつき」。ワープやポータル風の背景、シーン転換の勢い付け、ロゴ周りの放射など、短い尺で速度感が要る場面にそのまま使える。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/05/build-an-advanced-text-paragraph-template-in-cavalry/">段落全体を、文字の角に追従させて動かす ― Build an Advanced Text Paragraph Template in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ kamilk.co.uk（動画付き解説記事）</p>
+        <figure>
+          <img src="assets/cavalry-paragraph.png" alt="Build an Advanced Text Paragraph Template in Cavalry — Kamil K">
+          <figcaption>Build an Advanced Text Paragraph Template in Cavalry — Kamil K。</figcaption>
+        </figure>
+        <p>従来の1行用テキストテンプレートを、段落全体へ拡張した解説。要はComponent Constraintで図形を文字メッシュの点／辺に貼り付けること。各文字のText Background（1文字＝4点）を土台に、ハイライトを文字の右下へ正確に吸着させる。String Resizeが0〜100%へ進むのに合わせ、Count Sub-MeshesとJS Math（対象ID＝文字順×4＋角のオフセット）で吸着先を自動で送るため、文量が増えても組み直しにならない。</p>
+        <p><strong>表現ポイント：</strong>核は「文字を打つのではなく、文字の構造に部品を縛る」こと。長文テロップや説明文の出現にハイライトや下線を連動させたい告知・UI系の案件で、コピー差し替えに強いテンプレートになる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEのスピード線から。矩形＋Trim Pathsで1本作れば核は掴め、複製のばらつきで完成形まで一気に近づく。Cavalryの方は、まず1文字の背景の右下へ小さな四角を吸着させる所だけを試すと仕組みが分かる。</p>
+    
+      <p><a href="issues/2026-11-29.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.28号</p>
+
+      <h2 class="feature-title">ノイズとタイルで質感を作る</h2>
+      <p class="feature-subtitle">AEはシェイプだけで作る stylized な煙、Cavalryは小さなテクスチャを敷き詰めて文字を出すリビール</p>
+
+      <div class="news-item">
+        <h3><a href="https://motiondesign.school/blog/smoke-with-shape-modifiers/">プラグインなし、シェイプの組み合わせだけで煙らしく ― How to Make Smoke in After Effects with Shape Modifiers／Motion Design School</a></h3>
+        <p class="news-meta">Motion Design School ｜ motiondesign.school</p>
+        <figure>
+          <img src="assets/ae-smoke.jpg" alt="How to Make Smoke in After Effects with Shape Modifiers — Motion Design School">
+          <figcaption>How to Make Smoke in After Effects with Shape Modifiers — Motion Design School。</figcaption>
+        </figure>
+        <p>丸をRepeaterで連ね、Merge Pathsで1つに溶かし、Round Cornersで角を落として煙の塊を作る解説。仕上げにWiggle Transformでランダムな揺れを足すことで、キーフレームを打ち込まずにモクモク感が出る。記事後半では対案としてFractal Noise版（Contrast 200／Brightness -50、Evolutionを回す）も手順付きで紹介され、ベクターの煙と質感の煙を使い分けられる。</p>
+        <p><strong>表現ポイント：</strong>核は「形はマージで溶かし、動きはWiggleに任せる」こと。ロゴから立ち上る煙、湯気、ポップな爆発など、実写合成ではないグラフィック寄りの煙が欲しいCM・MVで即戦力。Fractal Noise版は背景の雲・霧・質感マットにも転用できる。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/09/advanced-and-responsive-textured-text-reveal-in-cavalry/">ベクターを増やさず、テクスチャで文字を出す ― Advanced and Responsive Textured Text Reveal in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ kamilk.co.uk（動画付き解説記事）</p>
+        <figure>
+          <img src="assets/cavalry-textured-reveal.png" alt="Advanced and Responsive Textured Text Reveal in Cavalry — Kamil K">
+          <figcaption>Advanced and Responsive Textured Text Reveal in Cavalry — Kamil K。</figcaption>
+        </figure>
+        <p>Call of Duty – Black Ops 7のActivisionロゴに着想を得た、グリッチ感のあるテキストリビールのテンプレート化解説。当初はDuplicatorで数千個のベクター片を作ったが重すぎたため、50%グレーの小さなタイル画像をImage Shaderで敷き詰める方式に転換。テキストの寸法からコンポサイズを自動で決め（Math Nodeで余白追加）、Duplicatorで画面全体を覆い、Behaviour Mixer＋Value Solver＋Noiseで1片ずつ順に出現させる。最後はAEでグローと色を足して仕上げる二段構え。</p>
+        <p><strong>表現ポイント：</strong>核は「細部はベクターで作らず、軽いテクスチャを量産して色だけ差し替える」こと。文字を変えればコンポも敷き詰めも自動で追従するため、タイトル違いを量産する告知・ゲーム系・テック系の案件でテンプレートとして強い。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEの煙から。丸＋Repeater＋Merge Pathsだけで最初の塊ができ、10分で感触が掴める。Cavalryの方はタイル＋Value Solverの出現だけを先に試すと核が分かる。</p>
+    
+      <p><a href="issues/2026-11-28.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.27号</p>
+
+      <h2 class="feature-title">手作業を式と仕組みに置き換える</h2>
+      <p class="feature-subtitle">AEは毎日使うエクスプレッションの実務トップ10、Cavalryは形同士が溶け合うメタボール</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=rsW4fwscwKI">線幅もスケールも、崩さず自動で保つ ― Top 10 After Effects Expressions for Amazing Motion Design／Ben Marriott</a></h3>
+        <p class="news-meta">Ben Marriott ｜ YouTube</p>
+        <figure>
+          <img src="assets/ae-top10-expressions.jpg" alt="Top 10 After Effects Expressions for Amazing Motion Design — Ben Marriott サムネイル">
+          <figcaption>Top 10 After Effects Expressions for Amazing Motion Design — Ben Marriott。</figcaption>
+        </figure>
+        <p>Ben Marriottが「最も使う」と断言するエクスプレッション10本をカウントダウン形式で紹介する1本。拡大しても線幅を一定に保つMaintain Stroke Width、親のスケールに引きずられないMaintain Scale、timeのバリエーション、Posterize Time、loopOut、別コンポ参照、wiggleまで、コピペ用のGoogleドキュメント付きで一気に揃う。</p>
+        <p><strong>表現ポイント：</strong>核は「アニメーションは手で打ち、関係性は式で保つ」こと。ロゴを拡大しても線が太くならない、親ヌルを動かしても子が崩れない——広告制作で毎回起きる微調整を、最初から式で封じておける。特に線幅維持はシェイプ主体のCMで即戦力。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/01/learn-how-to-make-metaballs-in-cavalry/">近づくと溶け合う、ベクターのメタボール ― Learn how to make Metaballs in Cavalry／Kamil K</a></h3>
+        <p class="news-meta">Kamil K ｜ kamilk.co.uk</p>
+        <figure>
+          <img src="assets/cavalry-metaballs.png" alt="Learn how to make Metaballs in Cavalry — Kamil K サムネイル">
+          <figcaption>Learn how to make Metaballs in Cavalry — Kamil K。</figcaption>
+        </figure>
+        <p>円同士が近づくと液体のように橋が架かって溶け合う「メタボール」を、解像度を落とさずベクターのまま作る3つの方法を比較する解説。①Boolean＋Path Offset（正で膨らませ、負で戻す）、②Flatten Shape Layers＋Bevel（Duplicator向きで軽い）、③両者の複合（橋の強さを制御できて速い）まで、重さと表現のトレードオフが分かる。</p>
+        <p><strong>表現ポイント：</strong>核は「膨らませてから戻すと、重なり部分だけが残ってつながる」というPath Offsetの往復。Subdivideでジオメトリを足すほどグニャリ感が増す。ロゴの合体、液体っぽいタイトル、細胞状の背景など、AEではブラー＋レベルで擬似的に作る表現を、Cavalryでは編集可能なベクターで持てる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEの線幅維持から。手持ちのシェイプに1行貼るだけで効果が分かり、そのままプリセット化できる。メタボールは③の複合方式だけ試せば十分。</p>
+    
+      <p><a href="issues/2026-11-27.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.26号</p>
+
+      <h2 class="feature-title">動きの周りで差がつく</h2>
+      <p class="feature-subtitle">AEは仕上げの小さな技の束、Cavalryは文字を立体に押し出すテンプレート化リグ</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=a7Nyzqy9_I0">液体・視線・揺れ。仕上げで効く10の小技 ― 10 Underrated Motion Design Techniques I LOVE／Ben Marriott</a></h3>
+        <p class="news-meta">Ben Marriott</p>
+        <figure>
+          <img src="assets/ae-underrated.jpg" alt="10 Underrated Motion Design Techniques I LOVE — Ben Marriott サムネイル">
+          <figcaption>10 Underrated Motion Design Techniques I LOVE — Ben Marriott。</figcaption>
+        </figure>
+        <p>見落とされがちな10技法を、ハートの液体アニメで実演する1本（約18分）。飛沫をSimple Chokerで丸める、CC Particle Worldの発生源を対象に追従させる、調整レイヤーのTransformに <code>wiggle(12, 3)</code> でゲートウィーブ（フィルムの微揺れ）を足す、Mirror×2で完全対称の装飾を作る、視線誘導（Eye Trace）までを一気に通す。</p>
+        <p><strong>表現ポイント：</strong>核は「主役の動きは変えず、接触・分離・揺れの“周り”を設計する」こと。広告の商品カットやタイトル周りで、動きは合っているのに何か平板、という時に引き出しとして効く。特にゲートウィーブは1行で全体にアナログな質感が乗り、12fpsのPosterizeと合わせると手描き感まで寄せられる。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/02/extrude-text-layers-in-cavalry/">文字を変えれば全体が追従する、立体テキストのリグ ― Extrude Text Layers in Cavalry（Tutorial 50）／Kamil K</a></h3>
+        <p class="news-meta">Kamil K</p>
+        <figure>
+          <img src="assets/cavalry-extrude.jpg" alt="Extrude Text Layers in Cavalry — Kamil K サムネイル">
+          <figcaption>Extrude Text Layers in Cavalry — Kamil K。</figcaption>
+        </figure>
+        <p>入力文字列をJavaScriptで1文字ずつの配列に分解し、全文字をExtrudeして押し出し、各文字のアンカーを直してからDuplicatorで単語・行へ再構築するリグ。単語→複数行へ段階的に複雑化し、文字ごとの色付けで詰まるIndex to Colorの問題（Sub-Meshを潰して解決）や、Duplicatorを2段重ねる際のIndex Context Depthまで含む実務寄りの解説。</p>
+        <p><strong>表現ポイント：</strong>核は「テキストは打つものではなく、分解→加工→再構築するデータとして扱う」こと。入力を差し替えるだけで全体が更新されるため、タイトル違い・言語違いを量産するCMやSNS展開のテンプレートにそのまま転用できる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEのゲートウィーブから。手持ちのカットに調整レイヤー1枚＋1行で、仕上げ感の違いがすぐ分かる。Cavalryのリグは腰を据えてテンプレ化する価値がある。</p>
+    
+      <p><a href="issues/2026-11-26.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.25号</p>
+
+      <h2 class="feature-title">骨を入れて歩かせる</h2>
+      <p class="feature-subtitle">AEはDuikのリグ、Cavalryは複製と変形で作るジェネラティブ表現</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=Y0RRBVnn2MA">イラストの人物を、骨を入れて歩かせる ― DUIK Angela Jumpstart Complete Beginner's Guide／Jake In Motion</a></h3>
+        <p class="news-meta">Jake In Motion（Jake Bartlett）</p>
+        <figure>
+          <img src="assets/ae-duik-angela.jpg" alt="DUIK Angela Jumpstart — Jake In Motion サムネイル">
+          <figcaption>DUIK Angela Jumpstart — Jake In Motion。</figcaption>
+        </figure>
+        <p>無料プラグインDuik Ángelaの入門決定版（約56分）。リグ向けの絵の作り方から、Bonesで骨格を作り、Auto-Rigで自動リグし、コントローラーだけが残るようコンポを整理するところまでを一気通貫で見せる。最後は自動のWalk／Run Cycleで歩行を作り、走りへの切り替えや膝のポップ修正まで扱う。</p>
+        <p><strong>表現ポイント：</strong>核は「絵を動かす」のではなく「骨＋IKのコントローラーをアニメーションする」設計に切り替えること。CMや解説動画で人物イラストを歩かせたり手を振らせたりする場面で、毎回パーツごとにキーを打たずに済み、ポーズの差し替えにも強い。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://photography.tutsplus.com/tutorials/cavalry-app--cms-109179">円1つから、花のような回転パターンを作る ― Cavalry app 101: A quickstart guide for new motion designers</a></h3>
+        <p class="news-meta">Envato Tuts+</p>
+        <figure>
+          <img src="assets/cavalry-generative.jpg" alt="Cavalry app 101 — Generative artwork — Envato Tuts+ サムネイル">
+          <figcaption>Cavalry app 101 — Generative artwork — Envato Tuts+。</figcaption>
+        </figure>
+        <p>後半の作例が本題。楕円1つ（Divisions 10、白フィル＋黒ストローク）にRadiusへのStagger（100→350）をつなぎ、Duplicator（Point分布・Count 30）で複製、さらにOscillator Deformer（Use Normals、-50〜50、Stagger 5）でうねらせると、線が重なった花状パターンが回転し続ける。</p>
+        <p><strong>表現ポイント：</strong>核は「形は1つ、違いはStaggerとOscillatorで後付けする」こと。個数や半径範囲を変えるだけで別柄になるため、背景テクスチャやローディング、タイトル周りの装飾モーションの量産に向く。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずCavalryから。円1つで10分もかからず結果が出て、Staggerの効き方が体で分かる。Duikは週末に腰を据えて。</p>
+    
+      <p><a href="issues/2026-11-25.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.24号</p>
+
+      <h2 class="feature-title">ループを手で繰り返さない</h2>
+      <p class="feature-subtitle">AEは切れ目のないwiggleとパスのループ、Cavalryは触ると文字が逃げるリアクティブ表現</p>
+
+      <div class="news-item">
+        <h3><a href="https://motiondesign.school/blog/top-3-after-effects-expressions/">切れ目なくループするwiggle ― Top 3 After Effects Expressions to Simplify Your Workflow</a></h3>
+        <p class="news-meta">Motion Design School ｜ Denys</p>
+        <figure>
+          <img src="assets/ae-expressions.gif" alt="Top 3 After Effects Expressions to Simplify Your Workflow — Motion Design School サムネイル">
+          <figcaption>Top 3 After Effects Expressions to Simplify Your Workflow — Motion Design School。</figcaption>
+        </figure>
+        <p>①通常は継ぎ目が出るwiggleを、2つのwiggleをlinearでつないでループ化、②loopIn()+loopOut()-valueで前後両方向ループ、③loopOutが効かないPathプロパティ専用のvalueAtTimeループ——の3つを、コピペできるコード付きで解説する実用記事。</p>
+        <p><strong>表現ポイント：</strong>核は「繰り返しをキーフレームで増やさず、式で閉じる」こと。SNS用のループGIFや背景の浮遊要素、エンドレスな波形・線画で、尺が変わっても打ち直しにならない。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://photography.tutsplus.com/is-cavalry-the-end-of-after-effects--ytc-101c">手が近づくと文字が逃げる ― Is Cavalry the end of After Effects?</a></h3>
+        <p class="news-meta">Envato Tuts+</p>
+        <figure>
+          <img src="assets/cavalry-submesh.jpg" alt="Is Cavalry the end of After Effects? — Envato Tuts+ / Sub-Mesh Deformer サムネイル">
+          <figcaption>Is Cavalry the end of After Effects? — Envato Tuts+ / Sub-Mesh Deformer。</figcaption>
+        </figure>
+        <p>Cavalry入門コースの中で、TextにSub-Mesh Deformerを入れ、PositionにGet Vectorをつないで「指す手」の画像から文字一字ずつが逃げるリアクティブタイポを作る章が秀逸。強さ1000に式で×30を重ねる増幅の仕方まで手順で見せる。</p>
+        <p><strong>表現ポイント：</strong>核はSub-Meshで文字を子メッシュ単位に割る＋Get Vectorで外部対象との距離を動きに変える発想。マウスや手に反応するWeb／展示向けモーション、触発されるタイトル演出に応用できる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEのループwiggleから。手持ちの浮遊アニメーションに貼るだけで、ループの継ぎ目チェックから解放される。</p>
+    
+      <p><a href="issues/2026-11-24.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.23号</p>
+
+      <h2 class="feature-title">レイヤーを増やさず、仕組みで片付ける</h2>
+      <p class="feature-subtitle">AEはマットとプリコンプを1レイヤーに畳むシェイプ技法、Cavalryはキーフレームを増やさず量産する4つの型</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/how-to-use-alpha-mattes-and-pre-comps">マットもプリコンプも、1レイヤーの中で完結させる ― Advanced Shape Layer Techniques in After Effects</a></h3>
+        <p class="news-meta">School of Motion ｜ Alex Deaton</p>
+        <figure>
+          <img src="assets/ae-shape-layer.jpg" alt="Advanced Shape Layer Techniques in After Effects — Alex Deaton サムネイル">
+          <figcaption>Advanced Shape Layer Techniques in After Effects — Alex Deaton（School of Motion）。</figcaption>
+        </figure>
+        <p>アルファマットとプリコンプで散らかったタイムラインを、シェイプグループ＋Merge Paths＋パスのエクスプレッションで「単一レイヤーのプリコンプ」に置き換えるチュートリアル。目の瞬きから花瓶の内側マスクまで、実例で組み立て方を示し、プロジェクトファイルも付く。</p>
+        <p><strong>表現ポイント：</strong>核はMerge PathsのIntersectで“レイヤー内マスク”を作る発想。連続ラスタライズや3D化でマットが壊れる事故を避けられ、アイコンや図形がはみ出さず動くインフォ／UIモーションで修正にも強い。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://astro.schoolofmotion.com/blog/4-cavalry-setups-save-animating-every-shape-by-hand">キーフレームは源流にだけ打つ ― 4 Cavalry Setups to Animate More With Fewer Keyframes</a></h3>
+        <p class="news-meta">School of Motion Blog</p>
+        <figure>
+          <img src="assets/cavalry-4-setups.jpg" alt="4 Cavalry Setups to Animate More With Fewer Keyframes — School of Motion サムネイル">
+          <figcaption>4 Cavalry Setups to Animate More With Fewer Keyframes — School of Motion（サムネイル）。</figcaption>
+        </figure>
+        <p>1つのモチーフから、①Duplicatorで繰り返しパターン、②StaggerをShape Time Offsetにつないでずらし出現、③Distribution切替で横帯／グリッド／円形バッジへ展開、④Randomは角度±12°など狭い範囲で“制御されたランダム”——の4セットアップを、手順付きで解説する9分記事。ダウンロード不要で試せる。</p>
+        <p><strong>表現ポイント：</strong>核は「源流のアニメーションと、複製・タイミング・ランダムを分離する」設計。個数を変えても打ち直しにならないため、背景パターンやタイトル周りの量産、クライアントの「あと少し増やして」に即応できる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずCavalryのセットアップ2から。Staggerのつなぎ方ひとつで、手持ちのパターンがそのまま“順に現れる”演出に変わる。</p>
+    
+      <p><a href="issues/2026-11-23.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.22号</p>
+
+      <h2 class="feature-title">文字と数字を“仕組み”で動かす</h2>
+      <p class="feature-subtitle">AEはキネティックタイプの4つの手口、CavalryはCSVから動くチャートのテンプレート化</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=85Spzc76TwE">文字を伸ばす・回す・弾ませる ― 4 Unique Kinetic Text Animations in After Effects | Tutorial</a></h3>
+        <p class="news-meta">YouTube ｜ Manuel does Motion</p>
+        <figure>
+          <img src="assets/ae-kinetic-text.jpg" alt="4 Unique Kinetic Text Animations — Manuel does Motion サムネイル">
+          <figcaption>4 Unique Kinetic Text Animations — Manuel does Motion（YouTubeサムネイル）。</figcaption>
+        </figure>
+        <p>タイムディスプレイスメントで文字を引き伸ばす、円形パスに沿わせる、エクスプレッションで文字をランダムに入れ替える、タイプツールでバウンスさせる——キネティックタイプの4つの技法を短時間で紹介するチュートリアル。</p>
+        <p><strong>表現ポイント：</strong>核は「テキストレイヤーを“素材”として変形させる発想」。引き伸ばしやパス沿い配置など、1つの文字を何通りにも料理する手口は、タイトルやキャッチコピーのバリエーション出しに直結する。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2025/02/creating-dynamic-data-charts-templates-with-csv-data-in-cavalry/">CSVを差し替えるだけでチャートが動く ― Creating Dynamic Data Charts Templates with CSV Data in Cavalry</a></h3>
+        <p class="news-meta">kamilk.co.uk ｜ Kamil K ｜ 動画付き解説記事</p>
+        <figure>
+          <img src="assets/cavalry-csv-charts.jpg" alt="Creating Dynamic Data Charts Templates with CSV Data in Cavalry — Kamil K サムネイル">
+          <figcaption>Creating Dynamic Data Charts Templates with CSV Data in Cavalry — Kamil K（サムネイル）。</figcaption>
+        </figure>
+        <p>CSVデータを読み込み、棒グラフのチャートをレスポンシブなテンプレートとして組む1時間超のミニコース。Value Arrayをマスターコントローラーにし、全体をわずか6キーフレームで駆動させる。プロジェクトファイル付き。</p>
+        <p><strong>表現ポイント：</strong>核は「数値をデータとして捉え、流し込む設計」。データが変わっても作り直さないテンプレート思考は、数字の多い広告・インフォグラフィックス案件で効く。Sub-MeshやComparisonノードの使い方も学べる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEのキネティックタイプから。4つのうち1つだけ真似すれば、今日のタイトルが一段変わる。</p>
+    
+      <p><a href="issues/2026-11-22.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.21号</p>
+
+      <h2 class="feature-title">形が変わる瞬間</h2>
+      <p class="feature-subtitle">AEは2D要素同士のモーフィング、Cavalryは物理シミュレーションで文字を破壊するForge Dynamics</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=APEgoeE5zE0">2D要素のモーフィング ― Make Morphing Animation with 2D Elements | After Effects Tutorial</a></h3>
+        <p class="news-meta">YouTube ｜ Nijat Ibrahimli（Voltage Tutorials）</p>
+        <figure>
+          <img src="assets/ae-morph-2d.jpg" alt="2D要素のモーフィング — Nijat Ibrahimli サムネイル">
+          <figcaption>2D要素のモーフィング — Nijat Ibrahimli（YouTubeサムネイル）。</figcaption>
+        </figure>
+        <p>楽器のイラストが「MUSIC」の文字へと滑らかに変形するモーフィングアニメーションを、シェイプとマスクの操作だけで段階的に作るチュートリアル。プロジェクトファイル付きで、手順を追いながら再現できる。</p>
+        <p><strong>表現ポイント：</strong>核は「2つの形の対応点を合わせ、タイミングをずらして変形させる」こと。ロゴから商品へ、アイコンからコピーへとつなぐ広告の場面転換にそのまま使える、モーフの基本形。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.kamilk.co.uk/2026/04/destroying-text-with-forge-dynamics-in-cavalry/">Forge Dynamicsで文字を破壊する ― Destroying Text with Forge Dynamics in Cavalry</a></h3>
+        <p class="news-meta">kamilk.co.uk ｜ Kamil K ｜ 動画付き解説記事</p>
+        <figure>
+          <img src="assets/cavalry-forge-text.jpg" alt="Forge Dynamicsで文字を破壊する — Kamil K サムネイル">
+          <figcaption>Forge Dynamicsで文字を破壊する — Kamil K（サムネイル）。</figcaption>
+        </figure>
+        <p>Auto Animateで動かしたテキストを、Forge Dynamicsの物理シミュレーションに引き渡して粉々に崩壊させるチュートリアル。重い「クラッシャー」の球をぶつけ、密度や「Start Asleep」で破壊のタイミングを制御する。マーカー1つでテキスト／シミュレーションの切り替えも連動できる。</p>
+        <p><strong>表現ポイント：</strong>核は「アニメーションと物理の“受け渡し”を設計する」こと。キーフレームでは作れない自然な崩れは、CMのインパクトカットやタイトルの破壊演出に直結する。同じ設定でも数値を変えるだけで全く違う結果になる。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEのモーフィングから。シェイプ2つで仕組みが掴めれば、ロゴの変形にもすぐ応用できる。</p>
+    
+      <p><a href="issues/2026-11-21.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.20号</p>
+
+      <h2 class="feature-title">つなぎと、物理の2本</h2>
+      <p class="feature-subtitle">AEはBen Marriottによるスムーズなトランジションの分解、Cavalryは物理シミュレーションForge Dynamicsの入門</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=UVDpgP7sRbw">コーヒーアニメで学ぶスムーズなトランジション ― After Effects Smooth Transitions - Animation Tutorial pt. 1</a></h3>
+        <p class="news-meta">YouTube ｜ Ben Marriott ｜ 2019/06/20</p>
+        <figure>
+          <img src="assets/ae-smooth-transitions.jpg" alt="コーヒーアニメで学ぶスムーズなトランジション — Ben Marriott サムネイル">
+          <figcaption>コーヒーアニメで学ぶスムーズなトランジション — Ben Marriott（YouTubeサムネイル）。</figcaption>
+        </figure>
+        <p>ループするコーヒーのアニメーション、その最初のトランジションを分解するシリーズ第1回。カップ上部のアニメート、注がれるミルクの液体表現、CC Tonerによる色調整まで、イージング系プラグインに頼らずグラフエディタとシェイプレイヤーだけで滑らかな「つなぎ」を作る手順を追います。プロジェクトファイルも配布されています。</p>
+        <p><strong>表現ポイント：</strong>核は「線幅を保ったまま形を変える」工夫——ScaleではなくSizeプロパティで動かすことで、ストロークの太さが崩れません。色はCC Tonerで一括管理する整理術も見どころ。広告のシーン転換やロゴのつなぎに直結します。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=ta6dSaL21yQ">物理で動かす — Forge Dynamics入門 ― Mastering Forge Dynamics in Cavalry: Simple Physics Simulations</a></h3>
+        <p class="news-meta">YouTube ｜ K Motion Tutorials（Kamil K） ｜ 2026/04/02 ｜ 約24分</p>
+        <figure>
+          <img src="assets/cavalry-forge-dynamics.jpg" alt="物理で動かす — Forge Dynamics入門 — K Motion Tutorials サムネイル">
+          <figcaption>物理で動かす — Forge Dynamics入門 — K Motion Tutorials（YouTubeサムネイル）。</figcaption>
+        </figure>
+        <p>Cavalryの物理シミュレーション「Forge Dynamics」の基礎を解説する入門編。Forgeシーンのセットアップ、Groundモード、Still／Dynamicのボディタイプと衝突形状、重力・バウンスなどプロパティの効き方を、設定を1つずつ変えながら実演で見せます。解説記事も併せてどうぞ（<a href="https://www.kamilk.co.uk/2026/04/introduction-to-forge-dynamics-in-cavalry/">Introduction to Forge Dynamics in Cavalry</a>）。</p>
+        <p><strong>表現ポイント：</strong>核は「数値を1つずつ小さく変えて、挙動を体で掴む」進め方。落ちもの、崩れる文字、弾むアイコンなど、キーフレームでは作りにくい自然な動きを広告カットに応用できます。シミュレーションはキャッシュして使うのがコツです。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEのトランジションから。コーヒー1カットの分解だけでも、明日のカットつなぎにすぐ使えます。</p>
+    
+      <p><a href="issues/2026-11-20.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.19号</p>
+
+      <h2 class="feature-title">線を自在に操る2本</h2>
+      <p class="feature-subtitle">AEはエクスプレッションで組むテーパーストローク、Cavalryはパスに沿ってシェイプを変形させるPathfinder</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.schoolofmotion.com/tapering-stroke-expressions-part-1">エクスプレッションで作るテーパーストローク ― Tutorial: Tapering A Stroke with Expressions in After Effects Part 1</a></h3>
+        <p class="news-meta">School of Motion ｜ Jake Bartlett ｜ <a href="https://www.youtube.com/watch?v=to0WiXD5b9U">動画（YouTube）</a></p>
+        <figure>
+          <img src="assets/ae-tapered-stroke.jpg" alt="エクスプレッションで作るテーパーストローク — Jake Bartlett サムネイル">
+          <figcaption>エクスプレッションで作るテーパーストローク — Jake Bartlett（School of Motionサムネイル）。</figcaption>
+        </figure>
+        <p>AEのシェイプレイヤーには、線幅を先細りにする機能が標準でありません。そこでTrim Pathsで線を細かく区切り、エクスプレッションで各区間の開始・終了と線幅を連動させる「テーパーストロークのリグ」を一から組む、2部作の前編です。ピックウィップでの参照から、スライダー／アングルコントロール、簡単な数式まで段階的に解説されます。</p>
+        <p><strong>表現ポイント：</strong>核は「1本のパスを“区間”に分けて、数値で制御する」発想。手描き風のライトオンやロゴの書き出しなど、線の太さに表情を持たせたい広告カットに直結します。完成したリグは無料プリセットとしても配布されています。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=_cqDxNEvNJc">パスに沿ってシェイプを変形させる ― Feature | Animate or deform shapes along a path in Cavalry</a></h3>
+        <p class="news-meta">Cavalry公式（Scene Group） ｜ YouTube</p>
+        <figure>
+          <img src="assets/cavalry-pathfinder.jpg" alt="パスに沿ってシェイプを変形させる — Cavalry公式 サムネイル">
+          <figcaption>パスに沿ってシェイプを変形させる — Cavalry公式（YouTubeサムネイル）。</figcaption>
+        </figure>
+        <p>PathfinderとDuplicatorを組み合わせ、矢印などのシェイプ群をパスに沿って配置・変形させながらアニメーションさせる、公式のフィーチャー解説です。パスの形状を変えるだけで群れ全体の動きが追従する、プロシージャルな作り方が分かります。</p>
+        <p><strong>表現ポイント：</strong>核は「パス＝動きのレール」という考え方。ロゴの周りを要素が流れる演出や、図解の矢印アニメーションなど、AEではキーフレームを大量に打ちがちな動きを、Cavalryならパス1本で制御できます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずCavalryのPathfinderから。パスを1本描くだけで、群れの動きがすぐ形になります。</p>
+    
+      <p><a href="issues/2026-11-19.html">この日の号ページを開く →</a></p>
+    </section>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.11.18号</p>
+
+      <h2 class="feature-title">動きの質を上げる2本</h2>
+      <p class="feature-subtitle">AEはグラフエディタの決定版、Cavalryはドットで形を作るVoxelize Duplicator</p>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=7pOCtlrrE3Y">グラフエディタ完全攻略 ― The LAST graph editor tutorial you'll ever need.</a></h3>
+        <p class="news-meta">After Effects Tutorial ｜ Jake In Motion（Jake Bartlett） ｜ YouTube</p>
+        <figure>
+          <img src="assets/ae-graph-editor.jpg" alt="グラフエディタ完全攻略 — Jake In Motion サムネイル">
+          <figcaption>グラフエディタ完全攻略 — Jake In Motion（YouTubeサムネイル）。</figcaption>
+        </figure>
+        <p>イージーイーズだけでは届かない「動きの質」を、スピードグラフとバリューグラフの使い分けから解説する25分の決定版。タイミングとスペーシングの基礎から、両グラフの利点・限界、大量のキーフレームへの応用まで一気通貫で学べる。</p>
+        <p><strong>表現ポイント：</strong>核は「速度（スピードグラフ）と値（バリューグラフ）を分けて考える」こと。ロゴの出方やUIの弾みなど、広告の短尺カットで「プロっぽさ」を決めるイージングの引き出しがそのまま増える。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://www.youtube.com/watch?v=-tTfA5xMZdg">ボクセライズ・デュプリケーター ― Creating Animation with Voxelize Duplicator in Cavalry App</a></h3>
+        <p class="news-meta">Tutorial ｜ heyalisa（Lisa） ｜ YouTube</p>
+        <figure>
+          <img src="assets/cavalry-voxelize.jpg" alt="Voxelize Duplicator — heyalisa サムネイル">
+          <figcaption>Voxelize Duplicator — heyalisa（YouTubeサムネイル）。</figcaption>
+        </figure>
+        <p>DuplicatorのVoxelize分布で、シェイプやタイポをドットの集合体に変換してアニメーションさせる入門チュートリアル。Oscillatorでうねりを、Color ArrayとFalloffで色と濃淡の変化をつける。無料版でできて、プロジェクトファイルも配布あり。</p>
+        <p><strong>表現ポイント：</strong>核は「1つの形を“粒”に分解して再構成する」発想。写真やロゴをドット絵状にほどく表現は、CMのアイキャッチやSNS広告の短いループ素材に直結する。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong>まずAEのグラフエディタから。今ある案件のキーフレームを1つ開き直すだけで、手触りが変わる。</p>
+    
+      <p><a href="issues/2026-11-18.html">この日の号ページを開く →</a></p>
+    </section>
+    <a class="back" href="index.html">← アーカイブへ戻る</a>
+  </article>
+</main>
+
+<script>
+document.getElementById('ds-summary-search').addEventListener('input', function(){
+  var q = this.value.trim().toLowerCase();
+  document.querySelectorAll('[data-search-item]').forEach(function(el){
+    el.style.display = (!q || el.textContent.toLowerCase().indexOf(q) >= 0) ? '' : 'none';
+  });
+});
+</script>
+
+<footer class="site-footer"><b>DAILY SCREEN</b> — white-screen.jp へのオマージュとして始まった、個人のための映像・デザイン日刊誌。</footer>
+<script src="pwa.js"></script>
+</body>
+</html>

@@ -237,3 +237,17 @@ a.card .ds-fav-btn{position:absolute;right:10px;bottom:10px;box-shadow:3px 3px 0
   .lead{padding:14px 16px}
   .study{padding:20px}
 }
+
+/* ---------- summary pages (features / tutorials) ---------- */
+.summary-nav{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px}
+.summary-nav a{
+  font-weight:900;font-size:.85rem;letter-spacing:.08em;text-decoration:none;
+  border:2px solid var(--line);padding:8px 16px;background:#fffdf7;color:var(--black);
+}
+.summary-nav a:hover{background:var(--black);color:var(--cream)}
+.ds-summary-note{font-size:.92rem;color:#444;margin-bottom:16px}
+.ds-summary-tools{margin-bottom:18px}
+#ds-summary-search{
+  font:inherit;font-size:.92rem;padding:9px 12px;border:2px solid var(--line);
+  background:#fffdf7;width:100%;
+}

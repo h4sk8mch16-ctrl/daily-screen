@@ -130,6 +130,11 @@
       var section = node.closest("section");
       var kicker = section ? text(section.querySelector(".kicker")) : "";
       var type = kicker.indexOf("チュートリアル") >= 0 ? "チュートリアル" : "ニュース";
+      var itemDate = date;
+      if (!itemDate) {
+        var dm = kicker.match(/(\d{4})\.(\d{2})\.(\d{2})/);
+        if (dm) itemDate = dm[1] + "-" + dm[2] + "-" + dm[3];
+      }
       var meta = text(node.querySelector(".news-meta"));
       var paras = node.querySelectorAll("p");
       var excerpt = "";
@@ -142,11 +147,11 @@
         url: a.href,
         type: type,
         source: meta.split("｜")[0].trim(),
-        date: date,
+        date: itemDate,
         excerpt: excerpt.slice(0, 180),
         thumb: thumbPath(node.querySelector("img")),
         issueUrl: location.href.split("#")[0],
-        issueLabel: date ? date.replace(/-/g, ".") + "号" : ""
+        issueLabel: itemDate ? itemDate.replace(/-/g, ".") + "号" : ""
       };
       node.insertBefore(makeBar(item), node.firstChild);
     });
