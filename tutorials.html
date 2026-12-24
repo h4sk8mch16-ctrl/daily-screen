@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>チュートリアルまとめ | DAILY SCREEN</title>
-<meta name="description" content="DAILY SCREENのAE／Cavalryチュートリアルだけを集めたまとめページ。全74本。">
+<meta name="description" content="DAILY SCREENのAE／Cavalryチュートリアルだけを集めたまとめページ。全76本。">
 <link rel="stylesheet" href="style.css">
 <meta name="theme-color" content="#141414">
 <link rel="manifest" href="manifest.json">
@@ -27,11 +27,41 @@
   <div class="article-head">
     <p class="kicker">AE／Cavalry チュートリアルまとめ</p>
     <h1>チュートリアルまとめ</h1>
-    <p class="article-meta">After Effects／Cavalry のチュートリアルだけを、新しい順に全74本（各項目の「☆ お気に入り」も使えます）</p>
+    <p class="article-meta">After Effects／Cavalry のチュートリアルだけを、新しい順に全76本（各項目の「☆ お気に入り」も使えます）</p>
   </div>
   <div class="ds-summary-tools"><input id="ds-summary-search" type="search" placeholder="タイトル・内容から検索（例：エクスプレッション、Duplicator、タイポ）" aria-label="チュートリアルを検索"></div>
   <div class="summary-nav"><a href="features.html">特集まとめへ →</a><a href="index.html">日別アーカイブへ →</a></div>
   <article>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.25号</p>
+
+      <h2 class="feature-title">液体っぽさを、2つの方法で作る</h2>
+      <p class="feature-subtitle">AEは標準エフェクトだけで泡を合成し、Cavalryは小さな文字で大きな文字を埋める仕組みを作ります</p>
+      <p>今日は「液体っぽさ」を2つの方法で作る2本。AEは標準エフェクトだけで泡を合成し、Cavalryは小さな文字で大きな文字を埋める仕組みを作ります。</p>
+
+      <div class="news-item">
+        <h3><a href="https://videodb.org/liquid-bubbles-in-after-effects-tutorial/6pAmzx9MjWc">標準エフェクトだけで、触れ合うとくっつく泡を作る ― Liquid Bubbles in After Effects | Tutorial／Manuel does Motion（Manuel）</a></h3>
+        <p class="news-meta">videodb.org／YouTube</p>
+        <figure>
+          <img src="assets/ae-liquid-bubbles.jpg" alt="Liquid Bubbles in After Effects | Tutorial — Manuel does Motion">
+          <figcaption>Liquid Bubbles in After Effects | Tutorial — Manuel does Motion</figcaption>
+        </figure>
+        <p>円シェイプにTurbulent Displaceをかけ、Evolutionへ <code>time*50</code> を入れて輪郭をゆらめかせます。複製した泡同士は、調整レイヤーのGaussian Blur＋Matte Chokerで境界を溶かし、触れるとくっつく液体感に。仕上げはレイヤースタイル（Inner Shadow／Bevel and Emboss／Stroke）と、文字を泡の内側だけCC Glassで屈折させるトラックマット分割です。</p>
+        <p><strong>表現ポイント：</strong> 核は「ぼかして締める（Blur＋Choker）」でメタボール化することと、屈折を文字の内側だけに分ける発想。飲料やコスメの広告、タイトル周りの質感付けにそのまま応用できます。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://kamilk.co.uk/tutorials/text-wrap-with-stitches-behaviour-in-cavalry/">大きな文字の中を、小さなランダム文字で埋める ― Text Wrap with Stitches Behaviour in Cavalry／Kamil K（Kamil Kurylonek）</a></h3>
+        <p class="news-meta">kamilk.co.uk</p>
+        <p>※記事ページから作例画像を取得できなかったため、今回は画像なしで紹介します。</p>
+        <p>大きなテキスト（Base Mesh）の内側に、Stitches Behaviourで縫い目状のパスを生成し、そのパスに沿って別のテキストレイヤーのランダムな文字を流し込む作例です。はみ出した余分な文字はIsWithinで隠し、マスク用のCustom Shapeを複製して接続のループ（とクラッシュ）を回避するのが実践的な肝。細いフォントではPath Offsetでマスクを少し太らせ、複数パスを持つフォントはFlatten Shapeで1つに潰してから生成します。</p>
+        <p><strong>表現ポイント：</strong> 核は「輪郭ではなく、内側をパスで埋める」こと。ベースの文字を差し替えるだけで中身が自動で埋まるモジュール式なので、キネティックタイプのバリエーション量産や、文字で文字を描くタイトル表現に使えます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong> まずAEから。円2つ＋Blur＋Matte Chokerだけで「くっつき」は再現できるので、10分で液体感の核が掴めます。</p>
+    
+      <p><a href="issues/2026-12-25.html">この日の号ページを開く →</a></p>
+    </section>
     <section class="feature" data-search-item>
       <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.24号</p>
 
