@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>チュートリアルまとめ | DAILY SCREEN</title>
-<meta name="description" content="DAILY SCREENのAE／Cavalryチュートリアルだけを集めたまとめページ。全76本。">
+<meta name="description" content="DAILY SCREENのAE／Cavalryチュートリアルだけを集めたまとめページ。全78本。">
 <link rel="stylesheet" href="style.css">
 <meta name="theme-color" content="#141414">
 <link rel="manifest" href="manifest.json">
@@ -27,11 +27,44 @@
   <div class="article-head">
     <p class="kicker">AE／Cavalry チュートリアルまとめ</p>
     <h1>チュートリアルまとめ</h1>
-    <p class="article-meta">After Effects／Cavalry のチュートリアルだけを、新しい順に全76本（各項目の「☆ お気に入り」も使えます）</p>
+    <p class="article-meta">After Effects／Cavalry のチュートリアルだけを、新しい順に全78本（各項目の「☆ お気に入り」も使えます）</p>
   </div>
   <div class="ds-summary-tools"><input id="ds-summary-search" type="search" placeholder="タイトル・内容から検索（例：エクスプレッション、Duplicator、タイポ）" aria-label="チュートリアルを検索"></div>
   <div class="summary-nav"><a href="features.html">特集まとめへ →</a><a href="index.html">日別アーカイブへ →</a></div>
   <article>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.26号</p>
+
+      <h2 class="feature-title">繰り返しを、手で打たずに生やす</h2>
+      <p class="feature-subtitle">AEはパーティクルをアニメーションの起爆装置に使い、Cavalryはキーフレームなしで波を作ります</p>
+      <p>今日は「繰り返しを、手で打たずに生やす」2本。AEはパーティクルをアニメーションの起爆装置に使い、Cavalryはキーフレームなしで波を作ります。</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/vines-leaves-particular-after-effects">パーティクルで、蔓の伸びに合わせて葉を生やす ― Make Vines and Leaves with Trapcode Particular in After Effects／Joey Korenman（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion</p>
+        <figure>
+          <img src="assets/ae-vines-particular.jpg" alt="Make Vines and Leaves with Trapcode Particular in After Effects — Joey Korenman">
+          <figcaption>Make Vines and Leaves with Trapcode Particular in After Effects — Joey Korenman</figcaption>
+        </figure>
+        <p>蔓はマスクパス＋Trapcode 3D StrokeのEndで伸ばし、そのパスをNullのPositionへ貼ってエミッターを沿わせます。葉は小さなプリコンをCustom Particleにし、Particularが「生まれた瞬間」を覚える性質を使って、蔓が通った場所でだけ葉のアニメーションを開始させます。</p>
+        <p><strong>表現ポイント：</strong> 核はパーティクルを煙や粉ではなく「タイミングを記録して再生する仕組み」として使うこと。花が順に開く、文字の軌跡から要素が次々に立つ、といった“通過したら発火する”表現に広く応用できます。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://motionwithrashid.com/how-to-create-a-simple-wave-animation-in-cavalry/">円1つ＋Duplicator＋Oscillatorで、永遠にうねるドットの波 ― How to Create a Simple Wave Animation in Cavalry／Motion with Rashid</a></h3>
+        <p class="news-meta">motionwithrashid.com</p>
+        <figure>
+          <img src="assets/cavalry-wave-dots.jpg" alt="How to Create a Simple Wave Animation in Cavalry — Motion with Rashid">
+          <figcaption>How to Create a Simple Wave Animation in Cavalry — Motion with Rashid</figcaption>
+        </figure>
+        <p>円をDuplicator（Linear／Count 10）で並べ、Oscillator（Frequency 1、Min 0／Max 150）をShape Position Yへ接続します。そのままでは全点が同時に上下するだけですが、Staggerを22にすると1点ずつ位相がずれ、波になります。色はColor ArrayをFillへ繋げばコピーごとに循環します。</p>
+        <p><strong>表現ポイント：</strong> 核は「動きはOscillator、波らしさはStagger」。キーフレームゼロで無限ループになるので、ローダー、背景パターン、オーディオビジュアライザー風グラフィックの土台にそのまま使えます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong> まずCavalryから。円1つでStaggerの効きがすぐ見えるので、5分で「ずらして波にする」感覚が掴めます。</p>
+    
+      <p><a href="issues/2026-12-26.html">この日の号ページを開く →</a></p>
+    </section>
     <section class="feature" data-search-item>
       <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.25号</p>
 
