@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>チュートリアルまとめ | DAILY SCREEN</title>
-<meta name="description" content="DAILY SCREENのAE／Cavalryチュートリアルだけを集めたまとめページ。全80本。">
+<meta name="description" content="DAILY SCREENのAE／Cavalryチュートリアルだけを集めたまとめページ。全82本。">
 <link rel="stylesheet" href="style.css">
 <meta name="theme-color" content="#141414">
 <link rel="manifest" href="manifest.json">
@@ -27,11 +27,41 @@
   <div class="article-head">
     <p class="kicker">AE／Cavalry チュートリアルまとめ</p>
     <h1>チュートリアルまとめ</h1>
-    <p class="article-meta">After Effects／Cavalry のチュートリアルだけを、新しい順に全80本（各項目の「☆ お気に入り」も使えます）</p>
+    <p class="article-meta">After Effects／Cavalry のチュートリアルだけを、新しい順に全82本（各項目の「☆ お気に入り」も使えます）</p>
   </div>
   <div class="ds-summary-tools"><input id="ds-summary-search" type="search" placeholder="タイトル・内容から検索（例：エクスプレッション、Duplicator、タイポ）" aria-label="チュートリアルを検索"></div>
   <div class="summary-nav"><a href="features.html">特集まとめへ →</a><a href="index.html">日別アーカイブへ →</a></div>
   <article>
+    <section class="feature" data-search-item>
+      <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.28号</p>
+
+      <h2 class="feature-title">ループを、仕組みで作る</h2>
+      <p class="feature-subtitle">AEはキーフレームを繰り返す側、Cavalryは絵そのものを端から端へつなげて流す側です</p>
+      <p>今日は両方とも「ループ」がテーマの2本。AEはキーフレームを繰り返す側、Cavalryは絵そのものを端から端へつなげて流す側です。</p>
+
+      <div class="news-item">
+        <h3><a href="https://schoolofmotion.com/blog/loop-expression-after-effects">キーフレームは1回だけ打つ。あとは loopOut に繰り返させる ― How to Use the Loop Expression in After Effects／Caleb Ward（School of Motion）</a></h3>
+        <p class="news-meta">School of Motion</p>
+        <figure>
+          <img src="assets/ae-loop-expression.webp" alt="How to Use the Loop Expression in After Effects — Caleb Ward">
+          <figcaption>How to Use the Loop Expression in After Effects — Caleb Ward</figcaption>
+        </figure>
+        <p>キーフレーム列を繰り返す loop 表現の総まとめです。loopOut／loopIn の違いから、cycle（そのまま反復）、pingpong（往復）、offset（前回の終端に積み上げて進み続ける）、continue（最後の速度を保つ）の4タイプ、さらに「最後の何キーだけを回すか」を決める引数までを、実例と無料プロジェクトファイル付きで解説します。</p>
+        <p><strong>表現ポイント：</strong> 核はタイプの使い分けです。歩行やロゴの反復は cycle／pingpong、回転し続ける歯車や流れ続ける背景は offset が本命。広告のループ納品や背景モーションで、キーを複製し続ける作業から解放されます。</p>
+      </div>
+
+      <div class="news-item">
+        <h3><a href="https://mfcreate.gumroad.com/l/offsetwrap">AEの「オフセット」をベクターのまま再現する、無料Deformer ― Cavalry OffsetWrap／MFcreate（Gumroad）</a></h3>
+        <p class="news-meta">Gumroad</p>
+        <p>※製品ページから作例画像を取得できなかったため、今回は画像なしで紹介します。</p>
+        <p>After EffectsのOffset相当をCavalryで実現する無料Deformer（Cavalry 2.8.0で検証済み、商用利用可）です。Shape／Group／DuplicatorにOffset Wrapを付け、Offset X／Yを動かすと端からはみ出した分が反対側から戻ります。1タイル分スライドさせると元に戻るので、そのままシームレスループになります。RecursiveやCut as Linesで、継ぎ目の線を出さずに切る／切らないも選べます。</p>
+        <p><strong>表現ポイント：</strong> 核は「ずらす量＝タイルの倍数」でループが閉じること。Duplicatorで作ったパターンを流す背景、横スクロールする帯、タイル状グラフィックの無限スクロールが、ベクターのシャープさを保ったまま作れます。</p>
+      </div>
+
+      <p><strong>今日試すなら：</strong> まずCavalryから。DuplicatorのパターンにOffsetWrapを付けてXを1タイル分動かすだけで、継ぎ目のないループの感覚がすぐ掴めます。</p>
+    
+      <p><a href="issues/2026-12-28.html">この日の号ページを開く →</a></p>
+    </section>
     <section class="feature" data-search-item>
       <p class="kicker">AE／Cavalry チュートリアル・表現コーナー ― 2026.12.27号</p>
 
